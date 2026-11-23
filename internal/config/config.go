@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"log/slog"
 	"net/url"
+	"strconv"
 	"strings"
 	"time"
 )
@@ -33,6 +34,12 @@ type Config struct {
 	// HydraIndexers optionally restricts searches to these Hydra indexer names
 	// (HYDRA_INDEXERS, comma-separated). Empty means all API-enabled indexers.
 	HydraIndexers []string
+	// RSSCategories optionally replaces the categories of RSS requests
+	// (SHIM_RSS_CATEGORIES, comma-separated Newznab IDs). ReadMeABook's RSS
+	// monitor always asks for 3030 and ignores the indexer's category
+	// settings; set this (one shim per ReadMeABook instance) to feed it e.g.
+	// 3130 instead. Nil means: use the categories ReadMeABook sends.
+	RSSCategories []int
 	// IndexerName is the name ReadMeABook shows for the virtual indexer (SHIM_INDEXER_NAME).
 	IndexerName string
 	// PublicURL optionally fixes the base of download links (SHIM_PUBLIC_URL).
@@ -94,6 +101,12 @@ func Load(getenv func(string) string) (Config, error) {
 		}
 	}
 
+	if cats, err := categories(get("SHIM_RSS_CATEGORIES")); err != nil {
+		errs = append(errs, fmt.Errorf("SHIM_RSS_CATEGORIES: %w", err))
+	} else {
+		cfg.RSSCategories = cats
+	}
+
 	if d, err := duration(get("SEARCH_TIMEOUT"), DefaultSearchTimeout); err != nil {
 		errs = append(errs, fmt.Errorf("SEARCH_TIMEOUT: %w", err))
 	} else {
@@ -119,6 +132,28 @@ func or(value, fallback string) string {
 		return fallback
 	}
 	return value
+}
+
+// categories parses a comma-separated list of positive Newznab category IDs,
+// skipping blanks and duplicates. An empty list gives nil.
+func categories(raw string) ([]int, error) {
+	var ids []int
+	seen := map[int]bool{}
+	for _, field := range strings.Split(raw, ",") {
+		field = strings.TrimSpace(field)
+		if field == "" {
+			continue
+		}
+		id, err := strconv.Atoi(field)
+		if err != nil || id <= 0 {
+			return nil, fmt.Errorf("%q is not a positive category ID like 3030", field)
+		}
+		if !seen[id] {
+			seen[id] = true
+			ids = append(ids, id)
+		}
+	}
+	return ids, nil
 }
 
 func duration(raw string, fallback time.Duration) (time.Duration, error) {
