@@ -92,18 +92,24 @@ func TestRSSGolden(t *testing.T) {
 
 func TestRSSRequest(t *testing.T) {
 	tests := []struct {
-		name  string
-		query string
-		want  hydra.SearchRequest
+		name     string
+		override []int // Options.RSSCategories (SHIM_RSS_CATEGORIES)
+		query    string
+		want     hydra.SearchRequest
 	}{
-		{"rmab monitor", "t=search&cat=3030&limit=100&extended=1", hydra.SearchRequest{Categories: []int{3030}, Limit: 100}},
-		{"comma list", "t=search&cat=3030,7020", hydra.SearchRequest{Categories: []int{3030, 7020}}},
-		{"query ignored", "t=search&q=ignored&cat=7020", hydra.SearchRequest{Categories: []int{7020}}},
-		{"no parameters", "", hydra.SearchRequest{}},
+		{"rmab monitor", nil, "t=search&cat=3030&limit=100&extended=1", hydra.SearchRequest{Categories: []int{3030}, Limit: 100}},
+		{"comma list", nil, "t=search&cat=3030,7020", hydra.SearchRequest{Categories: []int{3030, 7020}}},
+		{"query ignored", nil, "t=search&q=ignored&cat=7020", hydra.SearchRequest{Categories: []int{7020}}},
+		{"no parameters", nil, "", hydra.SearchRequest{}},
+		{"empty override keeps cat", []int{}, "t=search&cat=3030", hydra.SearchRequest{Categories: []int{3030}}},
+		{"override replaces cat", []int{3130}, "t=search&cat=3030&limit=100&extended=1", hydra.SearchRequest{Categories: []int{3130}, Limit: 100}},
+		{"override without cat", []int{3130, 7020}, "t=search", hydra.SearchRequest{Categories: []int{3130, 7020}}},
+		{"override ignores invalid cat", []int{3130}, "t=search&cat=x", hydra.SearchRequest{Categories: []int{3130}}},
 	}
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {
 			env := newEnv(t, nil, "")
+			env.h.opts.RSSCategories = tc.override
 			parseFeed(t, serve(env.h.RSS, "/1/api?"+tc.query))
 			if len(env.hydra.searches) != 1 || !reflect.DeepEqual(env.hydra.searches[0], tc.want) {
 				t.Errorf("searches %+v, want [%+v]", env.hydra.searches, tc.want)

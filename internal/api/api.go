@@ -33,6 +33,10 @@ type Options struct {
 	PublicURL *url.URL
 	// SearchTimeout bounds each call to Hydra.
 	SearchTimeout time.Duration
+	// RSSCategories is SHIM_RSS_CATEGORIES; nil = use the request's cat.
+	// RMAB's RSS monitor always sends cat=3030, so this lets a custom Hydra
+	// category (e.g. 3130) drive the feed.
+	RSSCategories []int
 	Logger        *slog.Logger
 }
 
@@ -179,13 +183,17 @@ func (h *Handler) Search(w http.ResponseWriter, r *http.Request) {
 }
 
 // RSS serves GET /1/api (the id is already checked): the latest releases
-// for RMAB's RSS monitor.
+// for RMAB's RSS monitor. When RSSCategories is set it replaces the
+// request's cat, which is then not even validated.
 func (h *Handler) RSS(w http.ResponseWriter, r *http.Request) {
 	q := r.URL.Query()
-	categories, _, err := intList(q, "cat")
-	if err != nil {
-		writeJSONError(w, http.StatusBadRequest, err.Error())
-		return
+	categories := h.opts.RSSCategories
+	if len(categories) == 0 {
+		var err error
+		if categories, _, err = intList(q, "cat"); err != nil {
+			writeJSONError(w, http.StatusBadRequest, err.Error())
+			return
+		}
 	}
 	limit, err := limitParam(q)
 	if err != nil {
