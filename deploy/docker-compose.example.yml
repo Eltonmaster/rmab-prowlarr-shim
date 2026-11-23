@@ -21,6 +21,7 @@ services:
       # Optional (defaults shown)
       # HYDRA_INDEXERS: "NZBgeek,DrunkenSlug"   # only search these Hydra indexers; default: all
       # SHIM_INDEXER_NAME: "NZBHydra2"
+      # SHIM_RSS_CATEGORIES: "3130"   # replaces the categories of RSS requests (RMAB always asks for 3030); default: unset
       # SHIM_PUBLIC_URL: "http://rmab-prowlarr-shim:9696"
       # SHIM_LISTEN: ":9696"
       # SEARCH_TIMEOUT: "150s"    # keep below RMAB's 180 s

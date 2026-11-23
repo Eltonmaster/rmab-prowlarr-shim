@@ -69,11 +69,22 @@ All settings are environment variables.
 | `HYDRA_API_KEY` | yes | | Hydra API key. |
 | `HYDRA_INDEXERS` | no | all | Comma-separated Hydra indexer names to search (Hydra's `indexers=`). |
 | `SHIM_INDEXER_NAME` | no | `NZBHydra2` | Name RMAB shows for the virtual indexer. |
+| `SHIM_RSS_CATEGORIES` | no | unset | Comma-separated Newznab category IDs (e.g. `3130`) that replace the categories of RSS requests. Unset = use what RMAB sends (`3030`). Non-numeric or ≤ 0 values make the shim refuse to start. |
 | `SHIM_PUBLIC_URL` | no | from request | Base for download links, e.g. `http://shim:9696`. |
 | `SHIM_LISTEN` | no | `:9696` | Listen address. |
 | `SEARCH_TIMEOUT` | no | `150s` | Per search against Hydra. Must stay below RMAB's 180 s. |
 | `DOWNLOAD_TIMEOUT` | no | `50s` | Per NZB fetch. Must stay below RMAB's 60 s. |
 | `LOG_LEVEL` | no | `info` | `debug`, `info`, `warn`, `error`. |
+
+### Custom categories
+
+- **Searches** honour custom categories already: in RMAB's indexer settings add the
+  category (e.g. `3130`) under "Custom" and the shim passes it to Hydra unchanged.
+- **RSS monitoring** is different: RMAB's RSS monitor always requests category `3030`
+  and ignores the per-indexer categories. Set `SHIM_RSS_CATEGORIES=3130` (comma-separated
+  for several) to make the shim use those categories for every RSS request instead.
+- Running two RMAB instances that need different RSS categories takes one shim
+  container per instance, each with its own `SHIM_RSS_CATEGORIES`.
 
 Changing `SHIM_API_KEY` invalidates download links the shim handed out earlier; RMAB
 just searches again.
