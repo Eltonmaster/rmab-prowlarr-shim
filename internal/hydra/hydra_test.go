@@ -69,6 +69,20 @@ func TestSearchRequestURL(t *testing.T) {
 		wantQuery string
 	}{
 		{
+			// Indexer-specific categories (3130 = German audiobooks on some
+			// indexers, mapped by a custom Hydra category) pass through unchanged.
+			name:      "custom category ids are sent as-is",
+			req:       SearchRequest{Query: "dune", Categories: []int{3130}},
+			wantPath:  "/api",
+			wantQuery: "t=search&q=dune&cat=3130&extended=1&apikey=" + testKey,
+		},
+		{
+			name:      "standard and custom categories mixed",
+			req:       SearchRequest{Categories: []int{3030, 3130}, Limit: 100},
+			wantPath:  "/api",
+			wantQuery: "t=search&cat=3030,3130&limit=100&extended=1&apikey=" + testKey,
+		},
+		{
 			name:      "empty query omits q",
 			req:       SearchRequest{Categories: []int{3030}, Limit: 100},
 			wantPath:  "/api",
