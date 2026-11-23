@@ -1,0 +1,6 @@
+/shim
+/shim.exe
+/dist/
+*.test
+*.out
+.env
