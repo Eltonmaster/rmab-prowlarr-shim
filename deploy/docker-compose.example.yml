@@ -1,0 +1,81 @@
+# Example stack: ReadMeABook + NZBHydra2 + rmab-prowlarr-shim on one network.
+# Copy this file, replace every value marked CHANGE-ME, then `docker compose up -d`.
+#
+# In ReadMeABook's setup wizard (or Settings), where it asks for Prowlarr, enter:
+#   URL:     http://rmab-prowlarr-shim:9696      (the container name below)
+#   API key: the value of SHIM_API_KEY
+# Then add the "NZBHydra2" indexer in RMAB's indexer settings.
+
+name: rmab-hydra
+
+services:
+  rmab-prowlarr-shim:
+    image: ghcr.io/eltonmaster/rmab-prowlarr-shim:latest
+    container_name: rmab-prowlarr-shim
+    restart: unless-stopped
+    environment:
+      # Required
+      SHIM_API_KEY: "CHANGE-ME-at-least-16-characters"   # what RMAB sends as the Prowlarr API key
+      HYDRA_URL: "http://nzbhydra2:5076"
+      HYDRA_API_KEY: "CHANGE-ME-hydra-api-key"            # NZBHydra2 > Config > Main > API key
+      # Optional (defaults shown)
+      # HYDRA_INDEXERS: "NZBgeek,DrunkenSlug"   # only search these Hydra indexers; default: all
+      # SHIM_INDEXER_NAME: "NZBHydra2"
+      # SHIM_RSS_CATEGORIES: "3130"   # replaces the categories of RSS requests (RMAB always asks for 3030); default: unset
+      # SHIM_PUBLIC_URL: "http://rmab-prowlarr-shim:9696"
+      # SHIM_LISTEN: ":9696"
+      # SEARCH_TIMEOUT: "150s"    # keep below RMAB's 180 s
+      # DOWNLOAD_TIMEOUT: "50s"   # keep below RMAB's 60 s
+      # LOG_LEVEL: "info"         # debug | info | warn | error
+    # No published port needed: RMAB reaches the shim over the compose network.
+    # Uncomment to reach it from the host as well.
+    # ports:
+    #   - "9696:9696"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 64m
+    networks: [rmab]
+    depends_on:
+      - nzbhydra2
+
+  nzbhydra2:
+    image: lscr.io/linuxserver/nzbhydra2:latest
+    container_name: nzbhydra2
+    restart: unless-stopped
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+    volumes:
+      - ./nzbhydra2/config:/config
+    ports:
+      - "5076:5076"   # Hydra's web UI, for setting up indexers
+    networks: [rmab]
+
+  readmeabook:
+    image: ghcr.io/kikootwo/readmeabook:latest
+    container_name: readmeabook
+    restart: unless-stopped
+    stop_grace_period: 90s
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      # Trimmed down; see ReadMeABook's own docker-compose.yml for the full list
+      # (Postgres/Redis data, bookdrop, ...) and your download client setup.
+      - ./readmeabook/config:/app/config
+      - ./readmeabook/cache:/app/cache
+      - ./downloads:/downloads
+      - ./media:/media
+      - ./readmeabook/pgdata:/var/lib/postgresql/data
+      - ./readmeabook/redis:/var/lib/redis
+    ports:
+      - "3030:3030"
+    networks: [rmab]
+    depends_on:
+      - rmab-prowlarr-shim
+
+networks:
+  rmab:

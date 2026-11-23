@@ -1,0 +1,15 @@
+.git
+.github
+.claude
+.env
+.gitignore
+.dockerignore
+Dockerfile
+dist
+deploy
+docs
+*.md
+*.test
+*.out
+/shim
+/shim.exe
