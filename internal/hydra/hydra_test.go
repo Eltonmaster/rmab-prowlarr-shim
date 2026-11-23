@@ -548,8 +548,23 @@ func TestRealFixture(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Search: %v", err)
 	}
-	if len(got) == 0 {
-		t.Fatal("no releases parsed from the real fixture")
+	if len(got) != 70 {
+		t.Fatalf("parsed %d releases, want 70", len(got))
+	}
+	// Recorded from NZBHydra2 (Nov 2026): no grabs attr, category 3130 only,
+	// usenetdate and an indexer "info" URL (with the indexer's key) per item.
+	first := model.Release{
+		GUID:          "7268589650717752688",
+		Title:         "J.K. Rowling-(Hoerbuch Mit Voller Besetzung 01)-Harry Potter Und Der Stein Der Weisen-ABOOK-WEB-DE-2026-SPOKEN",
+		Size:          617250020,
+		PublishDate:   date("2026-11-14T12:13:40Z"),
+		Categories:    []int{3130},
+		InfoURL:       "https://treasure-maps.com/details/c992c02b66dcb18dfd9f885926502fea#comments",
+		DownloadURL:   "https://hydra.example.org/getnzb/api/7268589650717752688?apikey=REDACTED",
+		SourceIndexer: "Treasure Maps",
+	}
+	if !reflect.DeepEqual(got[0], first) {
+		t.Errorf("first release =\n%+v\nwant\n%+v", got[0], first)
 	}
 	guids := map[string]bool{}
 	for i, r := range got {
@@ -574,6 +589,9 @@ func TestRealFixture(t *testing.T) {
 		}
 		if r.SourceIndexer == "" {
 			t.Errorf("release %d: no hydraIndexerName", i)
+		}
+		if !strings.Contains(r.DownloadURL, "/getnzb/api/") {
+			t.Errorf("release %d: link %q is not a /getnzb/api/ link", i, r.DownloadURL)
 		}
 		if strings.Contains(r.DownloadURL, testKey) {
 			t.Errorf("release %d: fixture contains a real-looking key", i)
