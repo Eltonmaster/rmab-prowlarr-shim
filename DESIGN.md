@@ -35,6 +35,7 @@ ReadMeABook ──(Prowlarr API, SHIM_API_KEY)──▶ shim ──(Newznab /api
 | `HYDRA_URL` | yes | | Hydra base URL, e.g. `http://nzbhydra2:5076` (may include a base path). |
 | `HYDRA_API_KEY` | yes | | Hydra API key. |
 | `HYDRA_INDEXERS` | no | all | Comma-separated Hydra indexer names to search (Hydra's `indexers=`). |
+| `SHIM_RSS_CATEGORIES` | no | from request | Comma-separated Newznab category IDs that replace the `cat` of RSS requests, e.g. `3130`. See "RSS". |
 | `SHIM_INDEXER_NAME` | no | `NZBHydra2` | Name RMAB shows for the virtual indexer. |
 | `SHIM_PUBLIC_URL` | no | from request | Base for download links, e.g. `http://shim:9696`. |
 | `SHIM_LISTEN` | no | `:9696` | Listen address. |
@@ -142,7 +143,13 @@ RMAB sends `query`, `type=search`, `limit=100`, `extended=1`, repeated
 ### `GET /1/api` (RSS)
 RMAB's RSS monitor sends `t=search&cat=3030&limit=100&extended=1&apikey=…`.
 Call `Hydra.Search` with an empty query (latest releases), `cat` split on commas,
-`limit`. Answer `application/rss+xml`:
+`limit`. When `SHIM_RSS_CATEGORIES` is set, its IDs replace `cat` (the request's
+`cat` is then ignored, even if invalid): RMAB hardcodes `cat=3030` for RSS
+(`defaultCategory` in `prowlarr.service.ts`) and ignores the per-indexer
+categories it uses for searches. Those accept custom IDs such as an indexer's
+3130 "German audiobooks", and the shim passes search categories through
+unchanged. RMAB instances that need different RSS categories each get their
+own shim container. Answer `application/rss+xml`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Hand-written after the Newznab spec, not recorded from Hydra. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+  <channel>
+    <atom:link href="http://hydra:5076/api" rel="self" type="application/rss+xml"/>
+    <title>NZBHydra2</title>
+    <description>NZBHydra2 Feed</description>
+    <newznab:response offset="0" total="5"/>
+    <item>
+      <title>Jane Author - The Long Book (Unabridged) [m4b]</title>
+      <guid isPermaLink="false">4810239348281717561</guid>
+      <link>http://hydra:5076/getnzb/api/4810239348281717561?apikey=REDACTED</link>
+      <comments>https://indexer.example/details/abc123</comments>
+      <pubDate>Tue, 01 Sep 2026 12:34:56 +0200</pubDate>
+      <category>Audio &gt; Audiobook</category>
+      <description>Jane Author - The Long Book</description>
+      <enclosure url="http://hydra:5076/getnzb/api/4810239348281717561?apikey=REDACTED" length="111" type="application/x-nzb"/>
+      <newznab:attr name="category" value="3000"/>
+      <newznab:attr name="category" value="3030"/>
+      <newznab:attr name="category" value="3030"/>
+      <newznab:attr name="size" value="123456789"/>
+      <newznab:attr name="grabs" value="42"/>
+      <newznab:attr name="hydraIndexerName" value="NZBgeek"/>
+    </item>
+    <item>
+      <title>Tom &amp; Jerry &ndash; Audio Edition</title>
+      <link>http://hydra:5076/getnzb/api/222?apikey=REDACTED</link>
+      <comments>http://hydra:5076/details/222?apikey=REDACTED</comments>
+      <pubDate>Wed, 02 Sep 2026 08:00:00 GMT</pubDate>
+      <size>2048</size>
+      <category>7020</category>
+    </item>
+    <item>
+      <title>No link at all</title>
+      <guid>333</guid>
+    </item>
+    <item>
+      <guid>444</guid>
+      <link>http://hydra:5076/getnzb/api/444?apikey=REDACTED</link>
+    </item>
+    <item>
+      <title>Enclosure length only</title>
+      <guid>555</guid>
+      <pubDate>not a date</pubDate>
+      <enclosure url="http://hydra:5076/getnzb/api/555?apikey=REDACTED" length="5555" type="application/x-nzb"/>
+      <newznab:attr name="usenetdate" value="Thu, 3 Sep 2026 10:00:00 -0000"/>
+      <newznab:attr name="grabs" value="n/a"/>
+    </item>
+  </channel>
+</rss>

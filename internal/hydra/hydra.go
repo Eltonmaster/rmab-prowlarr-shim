@@ -93,10 +93,10 @@ func New(opts Options) *Client {
 
 // Search implements Searcher.
 func (c *Client) Search(ctx context.Context, req SearchRequest) ([]model.Release, error) {
-	return nil, ErrNotImplemented
+	return c.search(ctx, req)
 }
 
 // Ping implements Searcher.
 func (c *Client) Ping(ctx context.Context) error {
-	return ErrNotImplemented
+	return c.ping(ctx)
 }

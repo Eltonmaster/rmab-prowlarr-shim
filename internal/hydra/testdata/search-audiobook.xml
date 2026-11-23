@@ -1,0 +1,1680 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/" version="2.0"><script/>
+    
+    <channel>
+        <title>NZBHydra 2</title>
+        <link>https://www.github.com/theotherp/nzbhydra2</link>
+        <webMaster>theotherp@posteo.net</webMaster>
+        <generator>NZBHydra2</generator>
+        <newznab:response offset="0" total="70"/>
+        <item>
+            <title>J.K. Rowling-(Hoerbuch Mit Voller Besetzung 01)-Harry Potter Und Der Stein Der Weisen-ABOOK-WEB-DE-2026-SPOKEN</title>
+            <link>https://hydra.example.org/getnzb/api/7268589650717752688?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/7268589650717752688?apikey=REDACTED" length="617250020" type="application/x-nzb"/>
+            <pubDate>Sat, 14 Nov 2026 12:13:40 +0000</pubDate>
+            <guid isPermaLink="false">7268589650717752688</guid>
+            <description>J.K. Rowling-(Hoerbuch Mit Voller Besetzung 01)-Harry Potter Und Der Stein Der Weisen-ABOOK-WEB-DE-2026-SPOKEN</description>
+            <comments>https://treasure-maps.com/details/c992c02b66dcb18dfd9f885926502fea#comments</comments>
+            <category>German Audiobooks</category>
+            <size>617250020</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="30"/>
+            <newznab:attr name="guid" value="7268589650717752688"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=c992c02b66dcb18dfd9f885926502fea&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="617250020"/>
+            <newznab:attr name="usenetdate" value="Sat, 14 Nov 2026 13:13:38 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.und.der.Stein.der.Weisen.(Ungekürztes.Hörbuch.mit.voller.Besetzung)</title>
+            <link>https://hydra.example.org/getnzb/api/-5594120636910227644?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5594120636910227644?apikey=REDACTED" length="835354881" type="application/x-nzb"/>
+            <pubDate>Fri, 13 Nov 2026 23:50:30 +0000</pubDate>
+            <guid isPermaLink="false">-5594120636910227644</guid>
+            <description>J.K.Rowling.-.Harry.Potter.und.der.Stein.der.Weisen.(Ungekürztes.Hörbuch.mit.voller.Besetzung)</description>
+            <comments>https://treasure-maps.com/details/ea77342e4e998807d1b09f9fc776cbc6#comments</comments>
+            <category>German Audiobooks</category>
+            <size>835354881</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="-5594120636910227644"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=ea77342e4e998807d1b09f9fc776cbc6&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="835354881"/>
+            <newznab:attr name="usenetdate" value="Sat, 14 Nov 2026 00:50:21 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling-Harry.Potter.und.der.Stein.der.Weisen.(Ungekürzt).es.Hörbuch.mit.voller.Besetzung).DE.MP3-ABook</title>
+            <link>https://hydra.example.org/getnzb/api/-7560863015839314480?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-7560863015839314480?apikey=REDACTED" length="833972914" type="application/x-nzb"/>
+            <pubDate>Tue, 10 Nov 2026 20:26:10 +0000</pubDate>
+            <guid isPermaLink="false">-7560863015839314480</guid>
+            <description>J.K.Rowling-Harry.Potter.und.der.Stein.der.Weisen.(Ungekürzt).es.Hörbuch.mit.voller.Besetzung).DE.MP3-ABook</description>
+            <comments>https://treasure-maps.com/details/60da728ddd329d5d468c6fb1da178cbe#comments</comments>
+            <category>German Audiobooks</category>
+            <size>833972914</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="-7560863015839314480"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=60da728ddd329d5d468c6fb1da178cbe&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="833972914"/>
+            <newznab:attr name="usenetdate" value="Tue, 10 Nov 2026 21:26:00 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.Harry.Potter.and.the.Order.of.the.Phoenix.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</title>
+            <link>https://hydra.example.org/getnzb/api/9110344982582553960?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/9110344982582553960?apikey=REDACTED" length="3259227424" type="application/x-nzb"/>
+            <pubDate>Mon, 05 Oct 2026 20:14:22 +0000</pubDate>
+            <guid isPermaLink="false">9110344982582553960</guid>
+            <description>J.K.Rowling.Harry.Potter.and.the.Order.of.the.Phoenix.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</description>
+            <comments>https://treasure-maps.com/details/5b44159ead788939b54c547299fa4b67#comments</comments>
+            <category>German Audiobooks</category>
+            <size>3259227424</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="9110344982582553960"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=5b44159ead788939b54c547299fa4b67&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="3259227424"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 22:14:15 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.Harry.Potter.and.the.Deathly.Hallows.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</title>
+            <link>https://hydra.example.org/getnzb/api/-5338612528683924288?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5338612528683924288?apikey=REDACTED" length="2423325829" type="application/x-nzb"/>
+            <pubDate>Mon, 05 Oct 2026 20:14:01 +0000</pubDate>
+            <guid isPermaLink="false">-5338612528683924288</guid>
+            <description>J.K.Rowling.Harry.Potter.and.the.Deathly.Hallows.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</description>
+            <comments>https://treasure-maps.com/details/08adf1f244b37224c1bc41208d72c6cc#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2423325829</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="-5338612528683924288"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=08adf1f244b37224c1bc41208d72c6cc&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2423325829"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 22:13:54 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.Harry.Potter.and.the.Half.Blood.Prince.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</title>
+            <link>https://hydra.example.org/getnzb/api/3455070876121441188?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/3455070876121441188?apikey=REDACTED" length="2127458645" type="application/x-nzb"/>
+            <pubDate>Mon, 05 Oct 2026 20:13:31 +0000</pubDate>
+            <guid isPermaLink="false">3455070876121441188</guid>
+            <description>J.K.Rowling.Harry.Potter.and.the.Half.Blood.Prince.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</description>
+            <comments>https://treasure-maps.com/details/81dd066c2159ff9a99ea970396b3d4b7#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2127458645</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="3455070876121441188"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=81dd066c2159ff9a99ea970396b3d4b7&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2127458645"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 22:13:28 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.Harry.Potter.and.the.Goblet.of.Fire.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</title>
+            <link>https://hydra.example.org/getnzb/api/-5700455127858197536?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5700455127858197536?apikey=REDACTED" length="2422019471" type="application/x-nzb"/>
+            <pubDate>Mon, 05 Oct 2026 20:13:11 +0000</pubDate>
+            <guid isPermaLink="false">-5700455127858197536</guid>
+            <description>J.K.Rowling.Harry.Potter.and.the.Goblet.of.Fire.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</description>
+            <comments>https://treasure-maps.com/details/2c2cc525b0702c5e3f3290168036cc03#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2422019471</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="-5700455127858197536"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=2c2cc525b0702c5e3f3290168036cc03&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2422019471"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 22:13:08 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.Harry.Potter.and.the.Prisoner.of.Azkaban.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</title>
+            <link>https://hydra.example.org/getnzb/api/2434840754362593123?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2434840754362593123?apikey=REDACTED" length="1424239825" type="application/x-nzb"/>
+            <pubDate>Mon, 05 Oct 2026 19:48:40 +0000</pubDate>
+            <guid isPermaLink="false">2434840754362593123</guid>
+            <description>J.K.Rowling.Harry.Potter.and.the.Prisoner.of.Azkaban.Full.Cast.Edition.2026.WEB.AAC.AUDiOBOOK-SOCiAL</description>
+            <comments>https://treasure-maps.com/details/68d22a851d24c8ca6a7507d755196ded#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1424239825</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="11"/>
+            <newznab:attr name="guid" value="2434840754362593123"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=68d22a851d24c8ca6a7507d755196ded&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1424239825"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 21:48:34 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Pemerity.Eagle-Das.inoffizielle.Harry-Potter-Lexikon.(Alles,.was.ein.Fan.wissen.muss-von.Acromantula.bis.Zentaur).DE.MP3-ABook</title>
+            <link>https://hydra.example.org/getnzb/api/-9085229779324822786?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-9085229779324822786?apikey=REDACTED" length="286431336" type="application/x-nzb"/>
+            <pubDate>Sun, 04 Oct 2026 23:48:34 +0000</pubDate>
+            <guid isPermaLink="false">-9085229779324822786</guid>
+            <description>Pemerity.Eagle-Das.inoffizielle.Harry-Potter-Lexikon.(Alles,.was.ein.Fan.wissen.muss-von.Acromantula.bis.Zentaur).DE.MP3-ABook</description>
+            <comments>https://treasure-maps.com/details/ce65b78e5857b210ef3d8b563be490cd#comments</comments>
+            <category>German Audiobooks</category>
+            <size>286431336</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="9"/>
+            <newznab:attr name="guid" value="-9085229779324822786"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=ce65b78e5857b210ef3d8b563be490cd&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="286431336"/>
+            <newznab:attr name="usenetdate" value="Mon, 05 Oct 2026 01:48:27 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-06-.und.der.Halbblutprinz</title>
+            <link>https://hydra.example.org/getnzb/api/6837834149358065158?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/6837834149358065158?apikey=REDACTED" length="2250668448" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:02 +0000</pubDate>
+            <guid isPermaLink="false">6837834149358065158</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-06-.und.der.Halbblutprinz</description>
+            <comments>https://treasure-maps.com/details/b1be912cbae6043e088655178d6f799d#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2250668448</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="20"/>
+            <newznab:attr name="guid" value="6837834149358065158"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=b1be912cbae6043e088655178d6f799d&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2250668448"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:28:59 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-04-.und.der.Feuerkelch</title>
+            <link>https://hydra.example.org/getnzb/api/9163682471933998309?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/9163682471933998309?apikey=REDACTED" length="2493329488" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:01 +0000</pubDate>
+            <guid isPermaLink="false">9163682471933998309</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-04-.und.der.Feuerkelch</description>
+            <comments>https://treasure-maps.com/details/1f3764e0e3932afaec9ed87c757bc976#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2493329488</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="9163682471933998309"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=1f3764e0e3932afaec9ed87c757bc976&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2493329488"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:28:16 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-02-.und.die.Kammer.des.Schreckens</title>
+            <link>https://hydra.example.org/getnzb/api/-1585160378612676255?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-1585160378612676255?apikey=REDACTED" length="1128147239" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:01 +0000</pubDate>
+            <guid isPermaLink="false">-1585160378612676255</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-02-.und.die.Kammer.des.Schreckens</description>
+            <comments>https://treasure-maps.com/details/bad66265c32745eaee872b548b42ce3f#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1128147239</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="14"/>
+            <newznab:attr name="guid" value="-1585160378612676255"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=bad66265c32745eaee872b548b42ce3f&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1128147239"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:27:49 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-07-.und.die.Heiligtuemer.des.Todes</title>
+            <link>https://hydra.example.org/getnzb/api/1692082000907454463?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1692082000907454463?apikey=REDACTED" length="2573570445" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:02 +0000</pubDate>
+            <guid isPermaLink="false">1692082000907454463</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-07-.und.die.Heiligtuemer.des.Todes</description>
+            <comments>https://treasure-maps.com/details/40ab3f08d38c5fac70dd09b5c69e0a4f#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2573570445</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="1692082000907454463"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=40ab3f08d38c5fac70dd09b5c69e0a4f&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="2573570445"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:27:38 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-01-.und.der.Stein.der.Weisen</title>
+            <link>https://hydra.example.org/getnzb/api/6410085919375779304?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/6410085919375779304?apikey=REDACTED" length="1062500170" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:00 +0000</pubDate>
+            <guid isPermaLink="false">6410085919375779304</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-01-.und.der.Stein.der.Weisen</description>
+            <comments>https://treasure-maps.com/details/5607d6590677c0de4cb59fae54d16534#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1062500170</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="14"/>
+            <newznab:attr name="guid" value="6410085919375779304"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=5607d6590677c0de4cb59fae54d16534&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1062500170"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:26:56 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-05-.und.der.Orden.des.Phoenix</title>
+            <link>https://hydra.example.org/getnzb/api/-8566687560445174804?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-8566687560445174804?apikey=REDACTED" length="3325729534" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:01 +0000</pubDate>
+            <guid isPermaLink="false">-8566687560445174804</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-05-.und.der.Orden.des.Phoenix</description>
+            <comments>https://treasure-maps.com/details/1574334996dfcae2ce6a2252832907ef#comments</comments>
+            <category>German Audiobooks</category>
+            <size>3325729534</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="23"/>
+            <newznab:attr name="guid" value="-8566687560445174804"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=1574334996dfcae2ce6a2252832907ef&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="3325729534"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:26:33 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.-03-.und.der.Gefangende.von.Azkaban</title>
+            <link>https://hydra.example.org/getnzb/api/8362562197189818213?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/8362562197189818213?apikey=REDACTED" length="1366278702" type="application/x-nzb"/>
+            <pubDate>Thu, 16 Jul 2026 14:41:01 +0000</pubDate>
+            <guid isPermaLink="false">8362562197189818213</guid>
+            <description>J.K.Rowling.-.Harry.Potter.-03-.und.der.Gefangende.von.Azkaban</description>
+            <comments>https://treasure-maps.com/details/a338eaf8f5ce8c89e5af95a0b6e39c10#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1366278702</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="15"/>
+            <newznab:attr name="guid" value="8362562197189818213"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=a338eaf8f5ce8c89e5af95a0b6e39c10&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1366278702"/>
+            <newznab:attr name="usenetdate" value="Thu, 21 May 2026 08:24:36 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K. Rowling - Harry Potter and the Prisoner of Azkaban (Full-Cast Audio Edition, Unabridged)</title>
+            <link>https://hydra.example.org/getnzb/api/1489204476624798465?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1489204476624798465?apikey=REDACTED" length="1053070325" type="application/x-nzb"/>
+            <pubDate>Wed, 29 Jul 2026 19:03:42 +0000</pubDate>
+            <guid isPermaLink="false">1489204476624798465</guid>
+            <description>J.K. Rowling - Harry Potter and the Prisoner of Azkaban (Full-Cast Audio Edition, Unabridged)</description>
+            <comments>https://treasure-maps.com/details/801a1b3f42c70f31393d30e1b0bbc0c8#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1053070325</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="18"/>
+            <newznab:attr name="guid" value="1489204476624798465"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=801a1b3f42c70f31393d30e1b0bbc0c8&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1053070325"/>
+            <newznab:attr name="usenetdate" value="Thu, 14 May 2026 07:58:11 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter and the Prisoner of Azkaban (Full-Cast Edition)</title>
+            <link>https://hydra.example.org/getnzb/api/5418245209631106847?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/5418245209631106847?apikey=REDACTED" length="1018008657" type="application/x-nzb"/>
+            <pubDate>Wed, 29 Jul 2026 19:00:41 +0000</pubDate>
+            <guid isPermaLink="false">5418245209631106847</guid>
+            <description>Harry Potter and the Prisoner of Azkaban (Full-Cast Edition)</description>
+            <comments>https://treasure-maps.com/details/864eae70308752e1324c13b979a071f4#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1018008657</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="17"/>
+            <newznab:attr name="guid" value="5418245209631106847"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=864eae70308752e1324c13b979a071f4&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1018008657"/>
+            <newznab:attr name="usenetdate" value="Sun, 15 Mar 2026 08:28:26 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter and the Goblet of Fire (Full-Cast Edition)</title>
+            <link>https://hydra.example.org/getnzb/api/9111862156898415770?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/9111862156898415770?apikey=REDACTED" length="1278895797" type="application/x-nzb"/>
+            <pubDate>Wed, 29 Jul 2026 19:00:41 +0000</pubDate>
+            <guid isPermaLink="false">9111862156898415770</guid>
+            <description>Harry Potter and the Goblet of Fire (Full-Cast Edition)</description>
+            <comments>https://treasure-maps.com/details/c531224e6f8564ef13ed8f4e1844d1bb#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1278895797</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="16"/>
+            <newznab:attr name="guid" value="9111862156898415770"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=c531224e6f8564ef13ed8f4e1844d1bb&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1278895797"/>
+            <newznab:attr name="usenetdate" value="Sun, 15 Mar 2026 08:25:11 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter and the Chamber of Secrets (Full-Cast Edition)</title>
+            <link>https://hydra.example.org/getnzb/api/1146767872280646264?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1146767872280646264?apikey=REDACTED" length="915407876" type="application/x-nzb"/>
+            <pubDate>Wed, 29 Jul 2026 19:00:40 +0000</pubDate>
+            <guid isPermaLink="false">1146767872280646264</guid>
+            <description>Harry Potter and the Chamber of Secrets (Full-Cast Edition)</description>
+            <comments>https://treasure-maps.com/details/8addacb678da7557389158026178cf51#comments</comments>
+            <category>German Audiobooks</category>
+            <size>915407876</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="17"/>
+            <newznab:attr name="guid" value="1146767872280646264"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=8addacb678da7557389158026178cf51&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="915407876"/>
+            <newznab:attr name="usenetdate" value="Sun, 15 Mar 2026 08:20:46 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.and.the.Prisoner.of.Azkaban.(Full-Cast.Audio.Edition)</title>
+            <link>https://hydra.example.org/getnzb/api/-7675889365419940629?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-7675889365419940629?apikey=REDACTED" length="789529075" type="application/x-nzb"/>
+            <pubDate>Sat, 21 Feb 2026 07:32:24 +0000</pubDate>
+            <guid isPermaLink="false">-7675889365419940629</guid>
+            <description>J.K.Rowling.-.Harry.Potter.and.the.Prisoner.of.Azkaban.(Full-Cast.Audio.Edition)</description>
+            <comments>https://treasure-maps.com/details/de4903998bbc7a1a9251703a273807c7#comments</comments>
+            <category>German Audiobooks</category>
+            <size>789529075</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="12"/>
+            <newznab:attr name="guid" value="-7675889365419940629"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=de4903998bbc7a1a9251703a273807c7&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="789529075"/>
+            <newznab:attr name="usenetdate" value="Sat, 21 Feb 2026 08:32:22 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J.K.Rowling.-.Harry.Potter.01.-.und.der.Stein.der.Weisen.(gelesen.von.Felix.von.Manteuffel)</title>
+            <link>https://hydra.example.org/getnzb/api/5868309402352601660?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/5868309402352601660?apikey=REDACTED" length="1062907212" type="application/x-nzb"/>
+            <pubDate>Mon, 29 Dec 2025 13:47:32 +0000</pubDate>
+            <guid isPermaLink="false">5868309402352601660</guid>
+            <description>J.K.Rowling.-.Harry.Potter.01.-.und.der.Stein.der.Weisen.(gelesen.von.Felix.von.Manteuffel)</description>
+            <comments>https://treasure-maps.com/details/e081efee6e32ee9cfcd5e106a2ab6e98#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1062907212</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="14"/>
+            <newznab:attr name="guid" value="5868309402352601660"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=e081efee6e32ee9cfcd5e106a2ab6e98&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="1062907212"/>
+            <newznab:attr name="usenetdate" value="Mon, 29 Dec 2025 14:36:23 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry.Potter.-.05.-.und.der.Orden.des.Phoenix</title>
+            <link>https://hydra.example.org/getnzb/api/2629919979105726377?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2629919979105726377?apikey=REDACTED" length="1064279285" type="application/x-nzb"/>
+            <pubDate>Mon, 25 Aug 2025 15:24:56 +0000</pubDate>
+            <guid isPermaLink="false">2629919979105726377</guid>
+            <description>Harry.Potter.-.05.-.und.der.Orden.des.Phoenix</description>
+            <comments>https://treasure-maps.com/details/06ae26d1de00b1bb2666629d972de38b#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1064279285</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="14"/>
+            <newznab:attr name="guid" value="2629919979105726377"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=06ae26d1de00b1bb2666629d972de38b&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="f5e8d90f78bec1267f6bf517631e91814e64ab23"/>
+            <newznab:attr name="size" value="1064279285"/>
+            <newznab:attr name="usenetdate" value="Mon, 25 Aug 2025 17:17:48 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry.Potter.und.der.Orden.des.Phoenix.(Harry.Potter.Bd.5).[Altenativdownload]</title>
+            <link>https://hydra.example.org/getnzb/api/-4082402079001822261?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-4082402079001822261?apikey=REDACTED" length="2153054449" type="application/x-nzb"/>
+            <pubDate>Tue, 01 Apr 2025 07:34:34 +0000</pubDate>
+            <guid isPermaLink="false">-4082402079001822261</guid>
+            <description>Harry.Potter.und.der.Orden.des.Phoenix.(Harry.Potter.Bd.5).[Altenativdownload]</description>
+            <comments>https://treasure-maps.com/details/20804e1411925013d07af4b79f6939fe#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2153054449</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="20"/>
+            <newznab:attr name="guid" value="-4082402079001822261"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=20804e1411925013d07af4b79f6939fe&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="cb23a8ca396ba42c661bef7ff56c6c8f377ee208"/>
+            <newznab:attr name="size" value="2153054449"/>
+            <newznab:attr name="usenetdate" value="Tue, 01 Apr 2025 09:34:01 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry.Potter.01-07.(Read.from.Stephen.Frey).(Englisch)</title>
+            <link>https://hydra.example.org/getnzb/api/2850041935376884766?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2850041935376884766?apikey=REDACTED" length="4116604331" type="application/x-nzb"/>
+            <pubDate>Tue, 03 Dec 2024 10:54:55 +0000</pubDate>
+            <guid isPermaLink="false">2850041935376884766</guid>
+            <description>Harry.Potter.01-07.(Read.from.Stephen.Frey).(Englisch)</description>
+            <comments>https://treasure-maps.com/details/bcc8f361f5da68856f669fde62833729#comments</comments>
+            <category>German Audiobooks</category>
+            <size>4116604331</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="151"/>
+            <newznab:attr name="guid" value="2850041935376884766"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=bcc8f361f5da68856f669fde62833729&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="10dd767581a4c0bd509ed624ea7f23bbbc98a9e0"/>
+            <newznab:attr name="size" value="4116604331"/>
+            <newznab:attr name="usenetdate" value="Tue, 03 Dec 2024 11:54:52 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry.Potter.01-07.(Read.from.Jim.Dale).(Englisch)</title>
+            <link>https://hydra.example.org/getnzb/api/6251622553595308680?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/6251622553595308680?apikey=REDACTED" length="3926169733" type="application/x-nzb"/>
+            <pubDate>Tue, 03 Dec 2024 10:54:04 +0000</pubDate>
+            <guid isPermaLink="false">6251622553595308680</guid>
+            <description>Harry.Potter.01-07.(Read.from.Jim.Dale).(Englisch)</description>
+            <comments>https://treasure-maps.com/details/128fe2f7e94c50d02c94503d0f989bf7#comments</comments>
+            <category>German Audiobooks</category>
+            <size>3926169733</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="141"/>
+            <newznab:attr name="guid" value="6251622553595308680"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=128fe2f7e94c50d02c94503d0f989bf7&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="88140957940acebe135bbf32cfd92758349dadf7"/>
+            <newznab:attr name="size" value="3926169733"/>
+            <newznab:attr name="usenetdate" value="Tue, 03 Dec 2024 11:53:58 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J. K. Rowling-Harry Potter Hogwarts Schulbuecher 03 - Die Maerchen von Beedle dem Barden-AUDiOBOOK-CD-MP3-DE-2021-PaZ</title>
+            <link>https://hydra.example.org/getnzb/api/-2050445129866231122?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-2050445129866231122?apikey=REDACTED" length="109975976" type="application/x-nzb"/>
+            <pubDate>Tue, 30 Jan 2024 15:14:57 +0000</pubDate>
+            <guid isPermaLink="false">-2050445129866231122</guid>
+            <description>J. K. Rowling-Harry Potter Hogwarts Schulbuecher 03 - Die Maerchen von Beedle dem Barden-AUDiOBOOK-CD-MP3-DE-2021-PaZ</description>
+            <comments>https://treasure-maps.com/details/20e0b99e6a8cd6a6f2b1a74b39acfed2#comments</comments>
+            <category>German Audiobooks</category>
+            <size>109975976</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="4"/>
+            <newznab:attr name="guid" value="-2050445129866231122"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=20e0b99e6a8cd6a6f2b1a74b39acfed2&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="f01a77713c400f3e2d6a4445fec82415b2ca723c"/>
+            <newznab:attr name="size" value="109975976"/>
+            <newznab:attr name="usenetdate" value="Tue, 30 Jan 2024 16:13:53 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J. K. Rowling - Harry Potter -01- und der Stein der Weisen</title>
+            <link>https://hydra.example.org/getnzb/api/-3204874518320555432?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-3204874518320555432?apikey=REDACTED" length="1007845615" type="application/x-nzb"/>
+            <pubDate>Sun, 14 Jan 2024 05:44:11 +0000</pubDate>
+            <guid isPermaLink="false">-3204874518320555432</guid>
+            <description>J. K. Rowling - Harry Potter -01- und der Stein der Weisen</description>
+            <comments>https://treasure-maps.com/details/7997783fb0325e5e989fd6e77286d72e#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1007845615</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="15"/>
+            <newznab:attr name="guid" value="-3204874518320555432"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=7997783fb0325e5e989fd6e77286d72e&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="82b1695f27e232c34f156da096428f1e48f776f1"/>
+            <newznab:attr name="size" value="1007845615"/>
+            <newznab:attr name="usenetdate" value="Sun, 14 Jan 2024 06:40:10 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</title>
+            <link>https://hydra.example.org/getnzb/api/-5867254940303765307?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5867254940303765307?apikey=REDACTED" length="1625811880" type="application/x-nzb"/>
+            <pubDate>Fri, 09 Jun 2023 13:38:30 +0000</pubDate>
+            <guid isPermaLink="false">-5867254940303765307</guid>
+            <description>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</description>
+            <comments>https://treasure-maps.com/details/156e825807bc25933d84802de8f28172#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1625811880</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="-5867254940303765307"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=156e825807bc25933d84802de8f28172&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="f35ec3feb5df482df7eb8258f5d82dee7361293b"/>
+            <newznab:attr name="size" value="1625811880"/>
+            <newznab:attr name="usenetdate" value="Fri, 09 Jun 2023 09:46:23 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Orden des Phoenix (Harry Potter Bd.5)</title>
+            <link>https://hydra.example.org/getnzb/api/7858251990271238995?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/7858251990271238995?apikey=REDACTED" length="2047251699" type="application/x-nzb"/>
+            <pubDate>Fri, 09 Jun 2023 13:38:27 +0000</pubDate>
+            <guid isPermaLink="false">7858251990271238995</guid>
+            <description>Harry Potter und der Orden des Phoenix (Harry Potter Bd.5)</description>
+            <comments>https://treasure-maps.com/details/f423cfdf9e8fd5e7abbf00b62f306286#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2047251699</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="25"/>
+            <newznab:attr name="guid" value="7858251990271238995"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=f423cfdf9e8fd5e7abbf00b62f306286&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="3a5315f51fc736714f84a987243a0b5ecb113782"/>
+            <newznab:attr name="size" value="2047251699"/>
+            <newznab:attr name="usenetdate" value="Fri, 09 Jun 2023 09:37:02 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Halbblutprinz (Harry Potter Bd.6)</title>
+            <link>https://hydra.example.org/getnzb/api/-2033893767468803356?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-2033893767468803356?apikey=REDACTED" length="1418291943" type="application/x-nzb"/>
+            <pubDate>Fri, 09 Jun 2023 13:38:27 +0000</pubDate>
+            <guid isPermaLink="false">-2033893767468803356</guid>
+            <description>Harry Potter und der Halbblutprinz (Harry Potter Bd.6)</description>
+            <comments>https://treasure-maps.com/details/92717782e9274bc5159a5a39a9b087e8#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1418291943</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="19"/>
+            <newznab:attr name="guid" value="-2033893767468803356"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=92717782e9274bc5159a5a39a9b087e8&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="301f8b60c8930e9ff5352ac953d38a02dbd0c838"/>
+            <newznab:attr name="size" value="1418291943"/>
+            <newznab:attr name="usenetdate" value="Fri, 09 Jun 2023 09:26:35 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Gefangene von Askaban (Harry Potter Bd.3)</title>
+            <link>https://hydra.example.org/getnzb/api/1325667854466623079?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1325667854466623079?apikey=REDACTED" length="617829464" type="application/x-nzb"/>
+            <pubDate>Thu, 08 Jun 2023 14:13:29 +0000</pubDate>
+            <guid isPermaLink="false">1325667854466623079</guid>
+            <description>Harry Potter und der Gefangene von Askaban (Harry Potter Bd.3)</description>
+            <comments>https://treasure-maps.com/details/471386f520ce3877ab0512cb700bccc5#comments</comments>
+            <category>German Audiobooks</category>
+            <size>617829464</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="11"/>
+            <newznab:attr name="guid" value="1325667854466623079"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=471386f520ce3877ab0512cb700bccc5&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="9d26f6a5f9b1baefcec1fc8249a7e7d046b2bd9e"/>
+            <newznab:attr name="size" value="617829464"/>
+            <newznab:attr name="usenetdate" value="Thu, 08 Jun 2023 16:03:34 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Feuerkelch (Harry Potter Bd.4)</title>
+            <link>https://hydra.example.org/getnzb/api/8453010423178535941?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/8453010423178535941?apikey=REDACTED" length="1106567219" type="application/x-nzb"/>
+            <pubDate>Thu, 08 Jun 2023 14:13:29 +0000</pubDate>
+            <guid isPermaLink="false">8453010423178535941</guid>
+            <description>Harry Potter und der Feuerkelch (Harry Potter Bd.4)</description>
+            <comments>https://treasure-maps.com/details/25c7c55b01b194a5fdc7b0f0b3238078#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1106567219</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="16"/>
+            <newznab:attr name="guid" value="8453010423178535941"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=25c7c55b01b194a5fdc7b0f0b3238078&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="2aa82239338f335e16d7df302f91a84990639eac"/>
+            <newznab:attr name="size" value="1106567219"/>
+            <newznab:attr name="usenetdate" value="Thu, 08 Jun 2023 16:01:11 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und die Kammer des Schreckens</title>
+            <link>https://hydra.example.org/getnzb/api/-5806637246938515576?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5806637246938515576?apikey=REDACTED" length="1070941638" type="application/x-nzb"/>
+            <pubDate>Sun, 04 Jun 2023 19:38:18 +0000</pubDate>
+            <guid isPermaLink="false">-5806637246938515576</guid>
+            <description>Harry Potter und die Kammer des Schreckens</description>
+            <comments>https://treasure-maps.com/details/22a877c263920a6767422a02ddb39f57#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1070941638</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="16"/>
+            <newznab:attr name="guid" value="-5806637246938515576"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=22a877c263920a6767422a02ddb39f57&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="8b6e91a5c257526ce71785d030e1c6e0ab085e9e"/>
+            <newznab:attr name="size" value="1070941638"/>
+            <newznab:attr name="usenetdate" value="Sun, 04 Jun 2023 21:34:09 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>J. K. Rowling Harry Potter Band 01 und der Stein der Weisen</title>
+            <link>https://hydra.example.org/getnzb/api/-3668365496401494447?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-3668365496401494447?apikey=REDACTED" length="1007846769" type="application/x-nzb"/>
+            <pubDate>Sun, 01 May 2022 19:49:01 +0000</pubDate>
+            <guid isPermaLink="false">-3668365496401494447</guid>
+            <description>J. K. Rowling Harry Potter Band 01 und der Stein der Weisen</description>
+            <comments>https://treasure-maps.com/details/1fe4bfdba36a1dae2767e01373bea2bd#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1007846769</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="15"/>
+            <newznab:attr name="guid" value="-3668365496401494447"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=1fe4bfdba36a1dae2767e01373bea2bd&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="be5370a0afcb21644744d6477921c46a492621ed"/>
+            <newznab:attr name="size" value="1007846769"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Apr 2022 21:58:03 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</title>
+            <link>https://hydra.example.org/getnzb/api/7782129999402518734?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/7782129999402518734?apikey=REDACTED" length="1625853171" type="application/x-nzb"/>
+            <pubDate>Sun, 01 May 2022 19:49:01 +0000</pubDate>
+            <guid isPermaLink="false">7782129999402518734</guid>
+            <description>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</description>
+            <comments>https://treasure-maps.com/details/8b53cd1ab2b1ebbb160d1c72033ad899#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1625853171</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="7782129999402518734"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=8b53cd1ab2b1ebbb160d1c72033ad899&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="d493f9ee2267f926882c06f617a3886cfd3e6ec1"/>
+            <newznab:attr name="size" value="1625853171"/>
+            <newznab:attr name="usenetdate" value="Mon, 14 Feb 2022 18:15:16 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Pemerity Eagle - Das inoffizielle Harry Potter-Lexikon</title>
+            <link>https://hydra.example.org/getnzb/api/3115042669999972599?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/3115042669999972599?apikey=REDACTED" length="240933680" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:50:01 +0000</pubDate>
+            <guid isPermaLink="false">3115042669999972599</guid>
+            <description>Pemerity Eagle - Das inoffizielle Harry Potter-Lexikon</description>
+            <comments>https://treasure-maps.com/details/c71c7aa3ddf5130c3d81c722350b610f#comments</comments>
+            <category>German Audiobooks</category>
+            <size>240933680</size>
+            <newznab:attr name="album" value="Das inoffizielle Harry-Potter-Lexikon (Alles, was ein Fan wissen muss - von Acromantula bis Zentaur)"/>
+            <newznab:attr name="artist" value="Pemerity Eagle"/>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="coverurl" value="https://picbit.io/music_505955.webp"/>
+            <newznab:attr name="deezer" value="218563842"/>
+            <newznab:attr name="files" value="7"/>
+            <newznab:attr name="guid" value="3115042669999972599"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=c71c7aa3ddf5130c3d81c722350b610f&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="label" value="Riva"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="1fc5334a57d0de177719e95ddbe2bd00a86dcca0"/>
+            <newznab:attr name="size" value="240933680"/>
+            <newznab:attr name="tracks" value="Kapitel 1,Kapitel 2,Kapitel 3,Kapitel 4,Kapitel 5,Kapitel 6,Kapitel 7,Kapitel 8,Kapitel 9,Kapitel 10,Kapitel 11,Kapitel 12,Kapitel 13,Kapitel 14,Kapitel 15,Kapitel 16,Kapitel 17,Kapitel 18,Kapitel 19,Kapitel 20,Kapitel 21,Kapitel 22,Kapitel 23,Kapitel 24,Kapitel 25,Kapitel 26,Kapitel 27,Kapitel 28,Kapitel 29,Kapitel 30,Kapitel 31,Kapitel 32,Kapitel 33,Kapitel 34,Kapitel 35,Kapitel 36,Kapitel 37,Kapitel 38,Kapitel 39,Kapitel 40,Kapitel 41,Kapitel 42,Kapitel 43,Kapitel 44,Kapitel 45,Kapitel 46,Kapitel 47,Kapitel 48,Kapitel 49,Kapitel 50,Kapitel 51,Kapitel 52,Kapitel 53,Kapitel 54,Kapitel 55,Kapitel 56,Kapitel 57,Kapitel 58,Kapitel 59,Kapitel 60,Kapitel 61,Kapitel 62,Kapitel 63,Kapitel 64,Kapitel 65,Kapitel 66,Kapitel 67,Kapitel 68,Kapitel 69,Kapitel 70,Kapitel 71,Kapitel 72,Kapitel 73,Kapitel 74,Kapitel 75,Kapitel 76,Kapitel 77,Kapitel 78,Kapitel 79,Kapitel 80,Kapitel 81,Kapitel 82,Kapitel 83,Kapitel 84,Kapitel 85,Kapitel 86,Kapitel 87,Kapitel 88,Kapitel 89,Kapitel 90,Kapitel 91,Kapitel 92,Kapitel 93,Kapitel 94,Kapitel 95,Kapitel 96,Kapitel 97,Kapitel 98,Kapitel 99,Kapitel 100,Kapitel 101,Kapitel 102,Kapitel 103,Kapitel 104,Kapitel 105,Kapitel 106"/>
+            <newznab:attr name="usenetdate" value="Fri, 15 Jan 2021 21:01:44 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Pemerity Eagle - Das inoffizielle Harry Potter-Buch der Zauberei</title>
+            <link>https://hydra.example.org/getnzb/api/6695102362577414547?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/6695102362577414547?apikey=REDACTED" length="288249630" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:50:01 +0000</pubDate>
+            <guid isPermaLink="false">6695102362577414547</guid>
+            <description>Pemerity Eagle - Das inoffizielle Harry Potter-Buch der Zauberei</description>
+            <comments>https://treasure-maps.com/details/f29cf6b621cfc90d32437d13cc61a9b5#comments</comments>
+            <category>German Audiobooks</category>
+            <size>288249630</size>
+            <newznab:attr name="album" value="Das inoffizielle Harry-Potter-Lexikon (Alles, was ein Fan wissen muss - von Acromantula bis Zentaur)"/>
+            <newznab:attr name="artist" value="Pemerity Eagle"/>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="coverurl" value="https://picbit.io/music_505955.webp"/>
+            <newznab:attr name="deezer" value="218563842"/>
+            <newznab:attr name="files" value="7"/>
+            <newznab:attr name="guid" value="6695102362577414547"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=f29cf6b621cfc90d32437d13cc61a9b5&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="label" value="Riva"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="0bc9f380be26bbd489392f19759b81e69daa714d"/>
+            <newznab:attr name="size" value="288249630"/>
+            <newznab:attr name="tracks" value="Kapitel 1,Kapitel 2,Kapitel 3,Kapitel 4,Kapitel 5,Kapitel 6,Kapitel 7,Kapitel 8,Kapitel 9,Kapitel 10,Kapitel 11,Kapitel 12,Kapitel 13,Kapitel 14,Kapitel 15,Kapitel 16,Kapitel 17,Kapitel 18,Kapitel 19,Kapitel 20,Kapitel 21,Kapitel 22,Kapitel 23,Kapitel 24,Kapitel 25,Kapitel 26,Kapitel 27,Kapitel 28,Kapitel 29,Kapitel 30,Kapitel 31,Kapitel 32,Kapitel 33,Kapitel 34,Kapitel 35,Kapitel 36,Kapitel 37,Kapitel 38,Kapitel 39,Kapitel 40,Kapitel 41,Kapitel 42,Kapitel 43,Kapitel 44,Kapitel 45,Kapitel 46,Kapitel 47,Kapitel 48,Kapitel 49,Kapitel 50,Kapitel 51,Kapitel 52,Kapitel 53,Kapitel 54,Kapitel 55,Kapitel 56,Kapitel 57,Kapitel 58,Kapitel 59,Kapitel 60,Kapitel 61,Kapitel 62,Kapitel 63,Kapitel 64,Kapitel 65,Kapitel 66,Kapitel 67,Kapitel 68,Kapitel 69,Kapitel 70,Kapitel 71,Kapitel 72,Kapitel 73,Kapitel 74,Kapitel 75,Kapitel 76,Kapitel 77,Kapitel 78,Kapitel 79,Kapitel 80,Kapitel 81,Kapitel 82,Kapitel 83,Kapitel 84,Kapitel 85,Kapitel 86,Kapitel 87,Kapitel 88,Kapitel 89,Kapitel 90,Kapitel 91,Kapitel 92,Kapitel 93,Kapitel 94,Kapitel 95,Kapitel 96,Kapitel 97,Kapitel 98,Kapitel 99,Kapitel 100,Kapitel 101,Kapitel 102,Kapitel 103,Kapitel 104,Kapitel 105,Kapitel 106"/>
+            <newznab:attr name="usenetdate" value="Fri, 15 Jan 2021 21:01:23 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Melissa Anelli - Das Phaenomen Harry Potter - Das Hoerbuch zum Buch</title>
+            <link>https://hydra.example.org/getnzb/api/836290269474944652?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/836290269474944652?apikey=REDACTED" length="329613465" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:55 +0000</pubDate>
+            <guid isPermaLink="false">836290269474944652</guid>
+            <description>Melissa Anelli - Das Phaenomen Harry Potter - Das Hoerbuch zum Buch</description>
+            <comments>https://treasure-maps.com/details/32e8f6d4bee57c0a963f13d6e49f3bc6#comments</comments>
+            <category>German Audiobooks</category>
+            <size>329613465</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="7"/>
+            <newznab:attr name="guid" value="836290269474944652"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=32e8f6d4bee57c0a963f13d6e49f3bc6&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="95df4ce770cba6228968aff78eccf3ac85622b80"/>
+            <newznab:attr name="size" value="329613465"/>
+            <newznab:attr name="usenetdate" value="Thu, 14 Jan 2021 06:20:37 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 5 - Der Orden Des Phoenix-27CD-2004-FKKAuDiOBooK</title>
+            <link>https://hydra.example.org/getnzb/api/-8839453449888047335?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-8839453449888047335?apikey=REDACTED" length="3095797830" type="application/x-nzb"/>
+            <pubDate>Tue, 11 Jul 2023 05:52:08 +0000</pubDate>
+            <guid isPermaLink="false">-8839453449888047335</guid>
+            <description>Harry Potter 5 - Der Orden Des Phoenix-27CD-2004-FKKAuDiOBooK</description>
+            <comments>https://treasure-maps.com/details/e9c8f96dffa892107fb293b795bcff64#comments</comments>
+            <category>German Audiobooks</category>
+            <size>3095797830</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="16"/>
+            <newznab:attr name="guid" value="-8839453449888047335"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=e9c8f96dffa892107fb293b795bcff64&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="ef30ce32a3dfe69ac000546cd794cfb961aa7d8a"/>
+            <newznab:attr name="size" value="3095797830"/>
+            <newznab:attr name="usenetdate" value="Sun, 05 Jul 2020 12:21:03 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 7 - Die Heiligtuemer des Todes-22CD-2008-FKKAuDiOBooK</title>
+            <link>https://hydra.example.org/getnzb/api/-4311962904637245764?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-4311962904637245764?apikey=REDACTED" length="1360152237" type="application/x-nzb"/>
+            <pubDate>Tue, 11 Jul 2023 05:52:09 +0000</pubDate>
+            <guid isPermaLink="false">-4311962904637245764</guid>
+            <description>Harry Potter 7 - Die Heiligtuemer des Todes-22CD-2008-FKKAuDiOBooK</description>
+            <comments>https://treasure-maps.com/details/e9e0a96ac1691e356b06d46318390c7c#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1360152237</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="14"/>
+            <newznab:attr name="guid" value="-4311962904637245764"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=e9e0a96ac1691e356b06d46318390c7c&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="language" value="English"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="122c569ce95a4e13b9e66031477e98779c2d9ea8"/>
+            <newznab:attr name="size" value="1360152237"/>
+            <newznab:attr name="usenetdate" value="Sun, 05 Jul 2020 12:18:49 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 6 - Harry Potter and the Half-Blood Prince</title>
+            <link>https://hydra.example.org/getnzb/api/8377530844177685921?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/8377530844177685921?apikey=REDACTED" length="1770079637" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">8377530844177685921</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 6 - Harry Potter and the Half-Blood Prince</description>
+            <comments>https://treasure-maps.com/details/cd56885b818c20bbc873eef89613fbd8#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1770079637</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="41"/>
+            <newznab:attr name="guid" value="8377530844177685921"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=cd56885b818c20bbc873eef89613fbd8&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="1af33e7b5073a390540d2f6b6c7f97b152e90e30"/>
+            <newznab:attr name="size" value="1770079637"/>
+            <newznab:attr name="usenetdate" value="Fri, 10 Jan 2020 04:37:33 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 5 - Harry Potter and the Order of the Phoenix</title>
+            <link>https://hydra.example.org/getnzb/api/4146096807213059786?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/4146096807213059786?apikey=REDACTED" length="2550765091" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">4146096807213059786</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 5 - Harry Potter and the Order of the Phoenix</description>
+            <comments>https://treasure-maps.com/details/298520c9ee4e981e8d9be0922963b137#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2550765091</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="56"/>
+            <newznab:attr name="guid" value="4146096807213059786"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=298520c9ee4e981e8d9be0922963b137&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="d20ff16e6cc284e012535622cbc51a8e04679233"/>
+            <newznab:attr name="size" value="2550765091"/>
+            <newznab:attr name="usenetdate" value="Fri, 10 Jan 2020 02:35:50 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 4 - Harry Potter and the Goblet of Fire</title>
+            <link>https://hydra.example.org/getnzb/api/8061349151519308171?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/8061349151519308171?apikey=REDACTED" length="1803655981" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">8061349151519308171</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 4 - Harry Potter and the Goblet of Fire</description>
+            <comments>https://treasure-maps.com/details/255ee8ef8c2bf857b7ca6bb7383a7b88#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1803655981</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="42"/>
+            <newznab:attr name="guid" value="8061349151519308171"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=255ee8ef8c2bf857b7ca6bb7383a7b88&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="2359d54327681fbeb9bdda52383134322bdb99c6"/>
+            <newznab:attr name="size" value="1803655981"/>
+            <newznab:attr name="usenetdate" value="Thu, 09 Jan 2020 06:36:37 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 3 - Harry Potter and the Prisoner of Azkaban</title>
+            <link>https://hydra.example.org/getnzb/api/-3339348794587114021?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-3339348794587114021?apikey=REDACTED" length="1053399019" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-3339348794587114021</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 3 - Harry Potter and the Prisoner of Azkaban</description>
+            <comments>https://treasure-maps.com/details/40a56f5931740c02e33a6b275c456a2e#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1053399019</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="27"/>
+            <newznab:attr name="guid" value="-3339348794587114021"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=40a56f5931740c02e33a6b275c456a2e&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="9f79552d6cac45be3af14a04563b5d7ceff36fcf"/>
+            <newznab:attr name="size" value="1053399019"/>
+            <newznab:attr name="usenetdate" value="Thu, 09 Jan 2020 04:33:01 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 2 - Harry Potter and the Chamber of Secrets</title>
+            <link>https://hydra.example.org/getnzb/api/-5638453755147757362?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5638453755147757362?apikey=REDACTED" length="845322790" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-5638453755147757362</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 2 - Harry Potter and the Chamber of Secrets</description>
+            <comments>https://treasure-maps.com/details/c36430dbd560219527a3b3473fcbff2c#comments</comments>
+            <category>German Audiobooks</category>
+            <size>845322790</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="24"/>
+            <newznab:attr name="guid" value="-5638453755147757362"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=c36430dbd560219527a3b3473fcbff2c&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="981c7b36c180fa30183da9c818a4df3560cb895b"/>
+            <newznab:attr name="size" value="845322790"/>
+            <newznab:attr name="usenetdate" value="Thu, 09 Jan 2020 03:21:53 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 1 - Harry Potter and the Philosopher's Stone</title>
+            <link>https://hydra.example.org/getnzb/api/7852346205139197087?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/7852346205139197087?apikey=REDACTED" length="731708383" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">7852346205139197087</guid>
+            <description>Harry Potter (by J.K. Rowling) - The Complete Story (read by Stephen Fry) [V0] Book 1 - Harry Potter and the Philosopher's Stone</description>
+            <comments>https://treasure-maps.com/details/5cb14df8be847c2a325434615a8b2159#comments</comments>
+            <category>German Audiobooks</category>
+            <size>731708383</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="22"/>
+            <newznab:attr name="guid" value="7852346205139197087"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=5cb14df8be847c2a325434615a8b2159&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="9911d5bcaa8a4b2a2484a2339705ef89009a7e58"/>
+            <newznab:attr name="size" value="731708383"/>
+            <newznab:attr name="usenetdate" value="Thu, 09 Jan 2020 02:24:26 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und die Kammer des Schreckens (Harry Potter Bd.2)</title>
+            <link>https://hydra.example.org/getnzb/api/-1531441300640592835?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-1531441300640592835?apikey=REDACTED" length="709449940" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-1531441300640592835</guid>
+            <description>Harry Potter und die Kammer des Schreckens (Harry Potter Bd.2)</description>
+            <comments>https://treasure-maps.com/details/fd4386466b283efd581d59e7c3d19b82#comments</comments>
+            <category>German Audiobooks</category>
+            <size>709449940</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="1"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="-1531441300640592835"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=fd4386466b283efd581d59e7c3d19b82&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="51f54c7b04b34e910360757fb3d05b2d238cbcd7"/>
+            <newznab:attr name="size" value="709449940"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:09:13 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</title>
+            <link>https://hydra.example.org/getnzb/api/-3556718542957115872?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-3556718542957115872?apikey=REDACTED" length="1619855088" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-3556718542957115872</guid>
+            <description>Harry Potter und die Heiligtuemer des Todes (Harry Potter Bd.7)</description>
+            <comments>https://treasure-maps.com/details/7d6cc9650f244103817a29247480a2c9#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1619855088</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="24"/>
+            <newznab:attr name="guid" value="-3556718542957115872"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=7d6cc9650f244103817a29247480a2c9&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="ac3041bb8c3f8ec1245d206a4d7fbdcf814f0c72"/>
+            <newznab:attr name="size" value="1619855088"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:08:52 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Stein der Weisen (Harry Potter Bd.1)</title>
+            <link>https://hydra.example.org/getnzb/api/2219247081353673231?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2219247081353673231?apikey=REDACTED" length="727246004" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">2219247081353673231</guid>
+            <description>Harry Potter und der Stein der Weisen (Harry Potter Bd.1)</description>
+            <comments>https://treasure-maps.com/details/2c8668590f42cae5fc9f9d35df4670b2#comments</comments>
+            <category>German Audiobooks</category>
+            <size>727246004</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="2"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="2219247081353673231"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=2c8668590f42cae5fc9f9d35df4670b2&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="0a516f3aaaf2418b99ef73906c6221927d4b506b"/>
+            <newznab:attr name="size" value="727246004"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:07:04 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Orden des Phoenix (Harry Potter Bd.5)</title>
+            <link>https://hydra.example.org/getnzb/api/-5006821214848658920?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5006821214848658920?apikey=REDACTED" length="2041623788" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-5006821214848658920</guid>
+            <description>Harry Potter und der Orden des Phoenix (Harry Potter Bd.5)</description>
+            <comments>https://treasure-maps.com/details/9660bc2ee232ae2d0e7a753050eaf43d#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2041623788</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="28"/>
+            <newznab:attr name="guid" value="-5006821214848658920"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=9660bc2ee232ae2d0e7a753050eaf43d&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="27aaffd9099cce0251345cf1c924b3cfeb75e1ba"/>
+            <newznab:attr name="size" value="2041623788"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:06:33 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Halbblutprinz (Harry Potter Bd.6)</title>
+            <link>https://hydra.example.org/getnzb/api/5581272971649606911?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/5581272971649606911?apikey=REDACTED" length="1412454628" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">5581272971649606911</guid>
+            <description>Harry Potter und der Halbblutprinz (Harry Potter Bd.6)</description>
+            <comments>https://treasure-maps.com/details/134f4263455dfe99a37a8569adaad77a#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1412454628</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="22"/>
+            <newznab:attr name="guid" value="5581272971649606911"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=134f4263455dfe99a37a8569adaad77a&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="8887869d971633ec28cf700e33126b476a9eefbe"/>
+            <newznab:attr name="size" value="1412454628"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:04:35 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Gefangene von Askaban (Harry Potter Bd.3)</title>
+            <link>https://hydra.example.org/getnzb/api/171817393306297718?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/171817393306297718?apikey=REDACTED" length="613688924" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">171817393306297718</guid>
+            <description>Harry Potter und der Gefangene von Askaban (Harry Potter Bd.3)</description>
+            <comments>https://treasure-maps.com/details/20d0f5891642da08c75b953c7d2c55b5#comments</comments>
+            <category>German Audiobooks</category>
+            <size>613688924</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="18"/>
+            <newznab:attr name="guid" value="171817393306297718"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=20d0f5891642da08c75b953c7d2c55b5&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="3ee0f883e877d8bab70b0578cb5eb444aea86b9d"/>
+            <newznab:attr name="size" value="613688924"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:03:07 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter und der Feuerkelch (Harry Potter Bd.4)</title>
+            <link>https://hydra.example.org/getnzb/api/-6650892575589053423?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-6650892575589053423?apikey=REDACTED" length="1103059812" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-6650892575589053423</guid>
+            <description>Harry Potter und der Feuerkelch (Harry Potter Bd.4)</description>
+            <comments>https://treasure-maps.com/details/704a2324fe73a9621507fa17f137bce1#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1103059812</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="28"/>
+            <newznab:attr name="guid" value="-6650892575589053423"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=704a2324fe73a9621507fa17f137bce1&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="4754a3e3c45a075ffde99177cc8b47861936809f"/>
+            <newznab:attr name="size" value="1103059812"/>
+            <newznab:attr name="usenetdate" value="Sun, 17 Nov 2019 18:02:39 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 7 - Harry Potter und die Heiligtuemer des Todes</title>
+            <link>https://hydra.example.org/getnzb/api/-724707407995845897?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-724707407995845897?apikey=REDACTED" length="1655050576" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-724707407995845897</guid>
+            <description>Harry Potter 7 - Harry Potter und die Heiligtuemer des Todes</description>
+            <comments>https://treasure-maps.com/details/a07a478c9c66da42763fea3f18652871#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1655050576</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="24"/>
+            <newznab:attr name="guid" value="-724707407995845897"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=a07a478c9c66da42763fea3f18652871&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="db014cb005f41c2f7d23802e94411c6857876940"/>
+            <newznab:attr name="size" value="1655050576"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:44:33 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 6 - Harry Potter und der Halbblutprinz</title>
+            <link>https://hydra.example.org/getnzb/api/2430214102183787265?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2430214102183787265?apikey=REDACTED" length="1451533568" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">2430214102183787265</guid>
+            <description>Harry Potter 6 - Harry Potter und der Halbblutprinz</description>
+            <comments>https://treasure-maps.com/details/fcea81bfed3a32a487aca62d676a58c5#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1451533568</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="22"/>
+            <newznab:attr name="guid" value="2430214102183787265"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=fcea81bfed3a32a487aca62d676a58c5&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="c466a3560446d8ffa145ef242c09935f7df9f9ec"/>
+            <newznab:attr name="size" value="1451533568"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:43:03 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 5 - Harry Potter und der Orden des Phoenix</title>
+            <link>https://hydra.example.org/getnzb/api/-5704305042183737167?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5704305042183737167?apikey=REDACTED" length="2134765120" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-5704305042183737167</guid>
+            <description>Harry Potter 5 - Harry Potter und der Orden des Phoenix</description>
+            <comments>https://treasure-maps.com/details/e6948cace1d3c804c016d51b66072ad4#comments</comments>
+            <category>German Audiobooks</category>
+            <size>2134765120</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="28"/>
+            <newznab:attr name="guid" value="-5704305042183737167"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=e6948cace1d3c804c016d51b66072ad4&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="5bd04f7083824462e4992a4d6fd7ebf4e08d8b4b"/>
+            <newznab:attr name="size" value="2134765120"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:41:59 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 4 - Harry Potter und der Feuerkelch</title>
+            <link>https://hydra.example.org/getnzb/api/-1478546176193278667?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-1478546176193278667?apikey=REDACTED" length="1613104268" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-1478546176193278667</guid>
+            <description>Harry Potter 4 - Harry Potter und der Feuerkelch</description>
+            <comments>https://treasure-maps.com/details/f428841119f5ec78ca73cec005a40358#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1613104268</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="24"/>
+            <newznab:attr name="guid" value="-1478546176193278667"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=f428841119f5ec78ca73cec005a40358&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="1adcfe6e5e50449cce844131aa1c1fe10abcf2ab"/>
+            <newznab:attr name="size" value="1613104268"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:35:16 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 3 - Harry Potter und der Gefangene von Askaban</title>
+            <link>https://hydra.example.org/getnzb/api/-1939530317711094004?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-1939530317711094004?apikey=REDACTED" length="878304372" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-1939530317711094004</guid>
+            <description>Harry Potter 3 - Harry Potter und der Gefangene von Askaban</description>
+            <comments>https://treasure-maps.com/details/b67abfbdcbcb03f0cacea442d9fc7c90#comments</comments>
+            <category>German Audiobooks</category>
+            <size>878304372</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="24"/>
+            <newznab:attr name="guid" value="-1939530317711094004"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=b67abfbdcbcb03f0cacea442d9fc7c90&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="f966835c77530eebc70f60873476756cd54f40b2"/>
+            <newznab:attr name="size" value="878304372"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:33:06 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 2 - Harry Potter und die Kammer des Schreckens</title>
+            <link>https://hydra.example.org/getnzb/api/-1138928405067012815?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-1138928405067012815?apikey=REDACTED" length="709440316" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-1138928405067012815</guid>
+            <description>Harry Potter 2 - Harry Potter und die Kammer des Schreckens</description>
+            <comments>https://treasure-maps.com/details/eb6e31adff4726ca7955f261deb814c2#comments</comments>
+            <category>German Audiobooks</category>
+            <size>709440316</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="-1138928405067012815"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=eb6e31adff4726ca7955f261deb814c2&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="86957b801ee83a9196c424564b94aa243fd2ed46"/>
+            <newznab:attr name="size" value="709440316"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:32:03 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter 1 - Harry Potter und der Stein der Weisen</title>
+            <link>https://hydra.example.org/getnzb/api/-249685661920586610?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-249685661920586610?apikey=REDACTED" length="668843812" type="application/x-nzb"/>
+            <pubDate>Wed, 02 Feb 2022 12:49:31 +0000</pubDate>
+            <guid isPermaLink="false">-249685661920586610</guid>
+            <description>Harry Potter 1 - Harry Potter und der Stein der Weisen</description>
+            <comments>https://treasure-maps.com/details/5b410ddf8ed3ec661ea77d90595d084f#comments</comments>
+            <category>German Audiobooks</category>
+            <size>668843812</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="20"/>
+            <newznab:attr name="guid" value="-249685661920586610"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=5b410ddf8ed3ec661ea77d90595d084f&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="sha1" value="a03586d734e68bba4a6f00ce5bc61a381ccf7e9b"/>
+            <newznab:attr name="size" value="668843812"/>
+            <newznab:attr name="usenetdate" value="Sat, 09 Nov 2019 12:31:03 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 07 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/-5915799209956725777?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5915799209956725777?apikey=REDACTED" length="1542227192" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">-5915799209956725777</guid>
+            <description>Joanne K. Rowlong - Harry Potter 07 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/cba8e7eaa394581337de76b102d932e4#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1542227192</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="65"/>
+            <newznab:attr name="guid" value="-5915799209956725777"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=cba8e7eaa394581337de76b102d932e4&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="f4ebf0a85066f1c5d33ea812a68456ac67e4aa8c"/>
+            <newznab:attr name="size" value="1542227192"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 20:22:38 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 06 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/-7574976810209252801?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-7574976810209252801?apikey=REDACTED" length="1291452444" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">-7574976810209252801</guid>
+            <description>Joanne K. Rowlong - Harry Potter 06 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/fdeabbea3df0dacdf46b9fd01d91f17e#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1291452444</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="55"/>
+            <newznab:attr name="guid" value="-7574976810209252801"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=fdeabbea3df0dacdf46b9fd01d91f17e&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="8f8b698ccc1cf0972f62d60b683f7a1ed3f3fe8f"/>
+            <newznab:attr name="size" value="1291452444"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 19:28:10 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 05 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/1132602079016930104?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1132602079016930104?apikey=REDACTED" length="1452358012" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">1132602079016930104</guid>
+            <description>Joanne K. Rowlong - Harry Potter 05 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/07f9945176588335bcc97996b2f38309#comments</comments>
+            <category>German Audiobooks</category>
+            <size>1452358012</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="61"/>
+            <newznab:attr name="guid" value="1132602079016930104"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=07f9945176588335bcc97996b2f38309&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="1292e1735e90b5e91c1bc5261a0a7167cdbceabc"/>
+            <newznab:attr name="size" value="1452358012"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 18:48:06 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 04 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/2302370692013121782?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/2302370692013121782?apikey=REDACTED" length="721502144" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">2302370692013121782</guid>
+            <description>Joanne K. Rowlong - Harry Potter 04 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/4a5636b6e3e8bf1e117ae8c14cf0c492#comments</comments>
+            <category>German Audiobooks</category>
+            <size>721502144</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="32"/>
+            <newznab:attr name="guid" value="2302370692013121782"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=4a5636b6e3e8bf1e117ae8c14cf0c492&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="6b042d2fc34d24c9a726db7ebe34b6d617839f0d"/>
+            <newznab:attr name="size" value="721502144"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 18:02:14 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 03 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/7907517951779841819?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/7907517951779841819?apikey=REDACTED" length="749737840" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">7907517951779841819</guid>
+            <description>Joanne K. Rowlong - Harry Potter 03 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/0b69c90eee1b7c58d3e636dc90bbedb0#comments</comments>
+            <category>German Audiobooks</category>
+            <size>749737840</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="34"/>
+            <newznab:attr name="guid" value="7907517951779841819"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=0b69c90eee1b7c58d3e636dc90bbedb0&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="f11a1dbf83a60974b0f7fcccf1259bb01e4a6f36"/>
+            <newznab:attr name="size" value="749737840"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 17:41:37 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 02 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/-5463188645251529134?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-5463188645251529134?apikey=REDACTED" length="443998704" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">-5463188645251529134</guid>
+            <description>Joanne K. Rowlong - Harry Potter 02 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/4671880441c09a7548ae8c28832cfa60#comments</comments>
+            <category>German Audiobooks</category>
+            <size>443998704</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="21"/>
+            <newznab:attr name="guid" value="-5463188645251529134"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=4671880441c09a7548ae8c28832cfa60&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="9af583eb45ec0fc20bbd136ec3d872eef7c5ece8"/>
+            <newznab:attr name="size" value="443998704"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 17:19:30 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K. Rowlong - Harry Potter 01 German Audiobook mp3</title>
+            <link>https://hydra.example.org/getnzb/api/4589937755692968864?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/4589937755692968864?apikey=REDACTED" length="365862624" type="application/x-nzb"/>
+            <pubDate>Sun, 11 Jun 2023 17:13:27 +0000</pubDate>
+            <guid isPermaLink="false">4589937755692968864</guid>
+            <description>Joanne K. Rowlong - Harry Potter 01 German Audiobook mp3</description>
+            <comments>https://treasure-maps.com/details/d772062fbbb8322579295c4730482a7f#comments</comments>
+            <category>German Audiobooks</category>
+            <size>365862624</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="19"/>
+            <newznab:attr name="guid" value="4589937755692968864"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=d772062fbbb8322579295c4730482a7f&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="0"/>
+            <newznab:attr name="sha1" value="5e15f4af831a8eac4077753e5675f73c78573b31"/>
+            <newznab:attr name="size" value="365862624"/>
+            <newznab:attr name="usenetdate" value="Wed, 18 Sep 2013 17:00:45 +0200"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Harry Potter - Stimmenquiz-Audiobook-DE-2007-oNePiEcE</title>
+            <link>https://hydra.example.org/getnzb/api/1112683486455587480?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/1112683486455587480?apikey=REDACTED" length="58679284" type="application/x-nzb"/>
+            <pubDate>Thu, 19 Nov 2026 11:32:25 +0000</pubDate>
+            <guid isPermaLink="false">1112683486455587480</guid>
+            <description>Harry Potter - Stimmenquiz-Audiobook-DE-2007-oNePiEcE</description>
+            <comments>https://treasure-maps.com/details/e5d0b6d6328d8cf34467c5fa50ef169c#comments</comments>
+            <category>German Audiobooks</category>
+            <size>58679284</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="8"/>
+            <newznab:attr name="guid" value="1112683486455587480"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=e5d0b6d6328d8cf34467c5fa50ef169c&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="58679284"/>
+            <newznab:attr name="usenetdate" value="Sat, 16 Mar 2013 17:48:38 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+        <item>
+            <title>Joanne K Rowling - Harry Potter Und Der Stein Der Weisen - Ausgabe Fuer Erwachsene-9CD-Audiobook-DE-2009-WaXTration</title>
+            <link>https://hydra.example.org/getnzb/api/-6828324191896745230?apikey=REDACTED</link>
+            <enclosure url="https://hydra.example.org/getnzb/api/-6828324191896745230?apikey=REDACTED" length="558005611" type="application/x-nzb"/>
+            <pubDate>Thu, 19 Nov 2026 20:59:27 +0000</pubDate>
+            <guid isPermaLink="false">-6828324191896745230</guid>
+            <description>Joanne K Rowling - Harry Potter Und Der Stein Der Weisen - Ausgabe Fuer Erwachsene-9CD-Audiobook-DE-2009-WaXTration</description>
+            <comments>https://treasure-maps.com/details/9ba4b6ccf736c4a664b4f0b4f790fa11#comments</comments>
+            <category>German Audiobooks</category>
+            <size>558005611</size>
+            <newznab:attr name="category" value="3130"/>
+            <newznab:attr name="comments" value="0"/>
+            <newznab:attr name="files" value="35"/>
+            <newznab:attr name="guid" value="-6828324191896745230"/>
+            <newznab:attr name="info" value="https://treasure-maps.com/api?t=getnfo&amp;id=9ba4b6ccf736c4a664b4f0b4f790fa11&amp;apikey=REDACTED&amp;raw=1"/>
+            <newznab:attr name="nfo" value="1"/>
+            <newznab:attr name="password" value="-1"/>
+            <newznab:attr name="size" value="558005611"/>
+            <newznab:attr name="usenetdate" value="Tue, 02 Nov 2010 18:44:44 +0100"/>
+            <newznab:attr name="hydraIndexerScore" value="0"/>
+            <newznab:attr name="hydraIndexerHost" value="treasure-maps.com"/>
+            <newznab:attr name="hydraIndexerName" value="Treasure Maps"/>
+        </item>
+    </channel>
+</rss>
