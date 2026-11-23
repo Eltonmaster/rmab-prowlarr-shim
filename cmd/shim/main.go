@@ -57,37 +57,9 @@ func run() error {
 		ForceAttemptHTTP2:     true,
 	}}
 
-	codec := linkcodec.New(linkcodec.DeriveKey(cfg.APIKey), cfg.HydraURL)
-	hydraClient := hydra.New(hydra.Options{
-		BaseURL:    cfg.HydraURL,
-		APIKey:     cfg.HydraAPIKey,
-		Indexers:   cfg.HydraIndexers,
-		HTTPClient: httpClient,
-	})
-	apiHandler := api.New(api.Options{
-		Hydra:         hydraClient,
-		Links:         codec,
-		IndexerName:   cfg.IndexerName,
-		PublicURL:     cfg.PublicURL,
-		SearchTimeout: cfg.SearchTimeout,
-		Logger:        logger.With("component", "api"),
-	})
-	downloadHandler := download.New(download.Options{
-		Links:       codec,
-		HydraAPIKey: cfg.HydraAPIKey,
-		HTTPClient:  httpClient,
-		Timeout:     cfg.DownloadTimeout,
-		Logger:      logger.With("component", "download"),
-	})
-
 	srv := &http.Server{
-		Addr: cfg.Listen,
-		Handler: server.New(server.Deps{
-			APIKey:   cfg.APIKey,
-			API:      apiHandler,
-			Download: downloadHandler,
-			Logger:   logger.With("component", "http"),
-		}),
+		Addr:              cfg.Listen,
+		Handler:           newHandler(cfg, httpClient, logger),
 		ReadHeaderTimeout: 10 * time.Second,
 		IdleTimeout:       120 * time.Second,
 	}
@@ -111,6 +83,40 @@ func run() error {
 		return err
 	}
 	return nil
+}
+
+// newHandler wires every component into the root handler. The end-to-end
+// test uses it with a fake Hydra.
+func newHandler(cfg config.Config, httpClient *http.Client, logger *slog.Logger) http.Handler {
+	codec := linkcodec.New(linkcodec.DeriveKey(cfg.APIKey), cfg.HydraURL)
+	hydraClient := hydra.New(hydra.Options{
+		BaseURL:    cfg.HydraURL,
+		APIKey:     cfg.HydraAPIKey,
+		Indexers:   cfg.HydraIndexers,
+		HTTPClient: httpClient,
+	})
+	apiHandler := api.New(api.Options{
+		Hydra:         hydraClient,
+		Links:         codec,
+		IndexerName:   cfg.IndexerName,
+		PublicURL:     cfg.PublicURL,
+		SearchTimeout: cfg.SearchTimeout,
+		RSSCategories: cfg.RSSCategories,
+		Logger:        logger.With("component", "api"),
+	})
+	downloadHandler := download.New(download.Options{
+		Links:       codec,
+		HydraAPIKey: cfg.HydraAPIKey,
+		HTTPClient:  httpClient,
+		Timeout:     cfg.DownloadTimeout,
+		Logger:      logger.With("component", "download"),
+	})
+	return server.New(server.Deps{
+		APIKey:   cfg.APIKey,
+		API:      apiHandler,
+		Download: downloadHandler,
+		Logger:   logger.With("component", "http"),
+	})
 }
 
 // healthcheck asks the local server for /ping. It needs no configuration

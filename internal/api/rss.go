@@ -58,7 +58,16 @@ type torznabAttr struct {
 
 // rssPubDate formats t like Newznab feeds do: RFC 1123 with a numeric zone, in UTC.
 func rssPubDate(t time.Time) string {
-	return t.UTC().Format(time.RFC1123Z)
+	return publishTime(t).Format(time.RFC1123Z)
+}
+
+// publishTime returns t in UTC, or the current time when Hydra gave no date,
+// so ReadMeABook never sees year 0001 (which would rank as ancient).
+func publishTime(t time.Time) time.Time {
+	if t.IsZero() {
+		return time.Now().UTC()
+	}
+	return t.UTC()
 }
 
 func newRSSItem(rel model.Release, indexer, link string) rssItem {

@@ -170,7 +170,7 @@ func (h *Handler) Search(w http.ResponseWriter, r *http.Request) {
 			Indexer:      h.indexerName(rel),
 			Title:        rel.Title,
 			Size:         rel.Size,
-			PublishDate:  rel.PublishDate.UTC().Format(time.RFC3339),
+			PublishDate:  publishTime(rel.PublishDate).Format(time.RFC3339),
 			Protocol:     "usenet",
 			DownloadURL:  link,
 			InfoURL:      rel.InfoURL,
