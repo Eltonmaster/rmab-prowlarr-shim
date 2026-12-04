@@ -60,6 +60,28 @@ func (h *Handler) Health(w http.ResponseWriter, r *http.Request) {
 	_, _ = w.Write([]byte("[]"))
 }
 
+// statusVersion is the version GET /api/v1/system/status reports. It is
+// semver-shaped so clients that parse Prowlarr's version still can.
+const statusVersion = "1.0.0-shim"
+
+// systemStatus is the subset of Prowlarr's /api/v1/system/status that
+// clients read. Narratarr's "Test" button shows version.
+type systemStatus struct {
+	AppName      string `json:"appName"`
+	InstanceName string `json:"instanceName"`
+	Version      string `json:"version"`
+}
+
+// SystemStatus serves GET /api/v1/system/status. Like Health it is instant
+// and never calls Hydra: the indexer list that clients fetch next does that.
+func (h *Handler) SystemStatus(w http.ResponseWriter, r *http.Request) {
+	writeJSON(w, http.StatusOK, systemStatus{
+		AppName:      "Prowlarr",
+		InstanceName: h.opts.IndexerName,
+		Version:      statusVersion,
+	})
+}
+
 // pingTimeout bounds the Hydra check behind RMAB's "test connection" button.
 const pingTimeout = 5 * time.Second
 

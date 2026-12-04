@@ -58,6 +58,17 @@ ones are missing.
 3. In RMAB's indexer settings, add the indexer called **NZBHydra2** (or whatever you set
    in `SHIM_INDEXER_NAME`) and set its priority and RSS options as you like.
 
+## Configure Narratarr
+
+[Narratarr](https://github.com/narratarr/narratarr) can use the shim as its Prowlarr too.
+
+1. Under Settings, find **Prowlarr** and enter the same URL and `SHIM_API_KEY` as for RMAB.
+   Use the address Narratarr reaches the shim on: download links point back at it.
+2. Press **Test**. It should say "Connected to Prowlarr 1.0.0-shim · 1 indexer enabled".
+3. Set **Categories** to the IDs your Hydra indexers use (e.g. `3130`). Narratarr sends them
+   with every search and its "latest" list; `SHIM_RSS_CATEGORIES` does not apply to it.
+4. Usenet releases are sent to SABnzbd, so set up SABnzbd in Narratarr as well.
+
 ## Configuration
 
 All settings are environment variables.

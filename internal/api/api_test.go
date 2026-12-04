@@ -162,6 +162,24 @@ var hydraErrors = []struct {
 	{"connection refused", &url.Error{Op: "Get", URL: "http://hydra:5076/api?apikey=" + hydraKey, Err: errors.New("connection refused")}, http.StatusBadGateway, "NZBHydra2 request failed"},
 }
 
+func TestSystemStatus(t *testing.T) {
+	env := newEnv(t, nil, "")
+	rec := serve(env.h.SystemStatus, "/api/v1/system/status")
+	if rec.Code != http.StatusOK {
+		t.Fatalf("status %d, body %s", rec.Code, rec.Body)
+	}
+	if ct := rec.Header().Get("Content-Type"); ct != jsonContentType {
+		t.Errorf("Content-Type %q", ct)
+	}
+	if env.hydra.pings != 0 || len(env.hydra.searches) != 0 {
+		t.Errorf("system status called Hydra (pings %d, searches %d)", env.hydra.pings, len(env.hydra.searches))
+	}
+	want := `{"appName":"Prowlarr","instanceName":"NZBHydra2","version":"1.0.0-shim"}`
+	if got := strings.TrimSpace(rec.Body.String()); got != want {
+		t.Errorf("body\n got %s\nwant %s", got, want)
+	}
+}
+
 func TestIndexers(t *testing.T) {
 	env := newEnv(t, nil, "")
 	rec := serve(env.h.Indexers, "/api/v1/indexer")
