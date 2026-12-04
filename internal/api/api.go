@@ -173,7 +173,7 @@ func (h *Handler) Search(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	releases, err := h.search(r, hydra.SearchRequest{Query: q.Get("query"), Categories: categories, Limit: limit})
+	releases, err := h.searchWithSpellings(r, hydra.SearchRequest{Query: q.Get("query"), Categories: categories, Limit: limit})
 	if err != nil {
 		h.writeHydraError(w, r, "search", err)
 		return
