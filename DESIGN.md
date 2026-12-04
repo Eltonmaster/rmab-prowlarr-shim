@@ -135,6 +135,13 @@ RMAB sends `query`, `type=search`, `limit=100`, `extended=1`, repeated
   (same release = same `GUID`, or the same link when there is no GUID). If one search fails it
   is logged (no query) and ignored; if both fail, the first one's error is answered. Costs one
   extra Hydra search, only for queries with umlauts. RSS (empty query) is unaffected.
+- **Numbers:** when that finds nothing at all (no error, zero releases) and `query` has words that
+  are numbers (a digit or fraction and no letter: `13`, `1/2`, `½`, `(2019)`, `#3`), search once
+  more without those words, again with both umlaut spellings, if at least 2 words are left.
+  Release names often spell numbers out ("Die 13 1/2 Leben des Käpt'n Blaubär" is "Die
+  dreizehneinhalb Leben des Kaeptn Blaubaer") and indexers want every word of the query. Words
+  that mix letters and digits ("Catch-22") stay. A failed retry is logged and the empty answer
+  stands. Costs extra searches only after an empty result.
 - Answer a JSON array (never `null`), one object per release:
 
 ```json

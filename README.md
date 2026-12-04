@@ -69,12 +69,21 @@ ones are missing.
    with every search and its "latest" list; `SHIM_RSS_CATEGORIES` does not apply to it.
 4. Usenet releases are sent to SABnzbd, so set up SABnzbd in Narratarr as well.
 
-## Umlauts in searches
+## Umlauts and numbers in searches
 
 Release names spell German umlauts out ("Toedliche Spiele"), but most indexers search
 "Tödliche" as "Todliche" and miss them. So when a search contains ä, ö, ü or ß, the shim
 also searches the spelled-out version (ae, oe, ue, ss) and merges both result lists. This
 helps Narratarr and RMAB alike and costs one extra Hydra search, only for such queries.
+
+Numbers are a similar trap: release names often spell them out ("Die dreizehneinhalb Leben
+des Kaeptn Blaubaer" for "Die 13 1/2 Leben des Käpt'n Blaubär"). When a search finds nothing
+at all and contains numbers (`13`, `1/2`, `½`, `(2019)`), the shim searches once more without
+them, as long as at least two words are left.
+
+Clients still rank what the shim returns with their own rules. RMAB's ranking, for one, treats
+"Toedliche" as a different word from "Tödliche" and insists on numbers from the title in
+automatic searches, so it may still skip such releases there; its interactive search lists them.
 
 ## Configuration
 
