@@ -14,7 +14,10 @@ const testKey = "0123456789abcdef0123"
 
 type fakeAPI struct{ called string }
 
-func (f *fakeAPI) Health(w http.ResponseWriter, r *http.Request)   { f.called = "health" }
+func (f *fakeAPI) Health(w http.ResponseWriter, r *http.Request) { f.called = "health" }
+func (f *fakeAPI) SystemStatus(w http.ResponseWriter, r *http.Request) {
+	f.called = "status"
+}
 func (f *fakeAPI) Indexers(w http.ResponseWriter, r *http.Request) { f.called = "indexers" }
 func (f *fakeAPI) Search(w http.ResponseWriter, r *http.Request)   { f.called = "search" }
 func (f *fakeAPI) RSS(w http.ResponseWriter, r *http.Request)      { f.called = "rss" }
@@ -48,6 +51,7 @@ func TestRoutesReachHandlers(t *testing.T) {
 	auth := map[string]string{"X-Api-Key": testKey}
 	for target, want := range map[string]string{
 		"/api/v1/health":                         "health",
+		"/api/v1/system/status":                  "status",
 		"/api/v1/indexer":                        "indexers",
 		"/api/v1/search?query=x&categories=3030": "search",
 		"/1/api?t=search&cat=3030":               "rss",

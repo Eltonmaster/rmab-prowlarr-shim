@@ -124,6 +124,10 @@ func TestEndToEndLikeReadMeABook(t *testing.T) {
 	if code, _, body := get(t, shim.URL+"/api/v1/health", true); code != 200 || strings.TrimSpace(body) != "[]" {
 		t.Fatalf("health: %d %s", code, body)
 	}
+	// Narratarr's "Test" button asks for system/status before the indexer list.
+	if code, _, body := get(t, shim.URL+"/api/v1/system/status", true); code != 200 || !strings.Contains(body, `"version":`) {
+		t.Fatalf("system status: %d %s", code, body)
+	}
 	code, _, body := get(t, shim.URL+"/api/v1/indexer", true)
 	var indexers []struct {
 		ID       int    `json:"id"`

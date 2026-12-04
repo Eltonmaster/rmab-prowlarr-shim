@@ -17,6 +17,7 @@ import (
 // APIHandlers is implemented by internal/api.Handler.
 type APIHandlers interface {
 	Health(w http.ResponseWriter, r *http.Request)
+	SystemStatus(w http.ResponseWriter, r *http.Request)
 	Indexers(w http.ResponseWriter, r *http.Request)
 	Search(w http.ResponseWriter, r *http.Request)
 	RSS(w http.ResponseWriter, r *http.Request)
@@ -37,6 +38,7 @@ type Deps struct {
 //
 //	/ping               unauthenticated liveness check for Docker ("ok")
 //	/api/v1/health      Prowlarr health
+//	/api/v1/system/status Prowlarr system status (Narratarr's connection test)
 //	/api/v1/indexer     Prowlarr indexer list
 //	/api/v1/search      Prowlarr search
 //	/{id}/api           Prowlarr per-indexer Newznab/Torznab feed (RSS)
@@ -52,6 +54,7 @@ func New(d Deps) http.Handler {
 		_, _ = w.Write([]byte("ok"))
 	})
 	mux.Handle("GET /api/v1/health", auth(d.API.Health))
+	mux.Handle("GET /api/v1/system/status", auth(d.API.SystemStatus))
 	mux.Handle("GET /api/v1/indexer", auth(d.API.Indexers))
 	mux.Handle("GET /api/v1/search", auth(d.API.Search))
 	mux.Handle("GET /{id}/api", auth(virtualIndexerOnly(d.API.RSS)))

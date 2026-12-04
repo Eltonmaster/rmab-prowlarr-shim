@@ -65,6 +65,7 @@ a shared type or signature has to change, stop and say so instead of editing it.
 |---|---|---|
 | `/ping` | none | `ok` (Docker health check) |
 | `/api/v1/health` | key | `api.Health`: `[]`, instant, never calls Hydra |
+| `/api/v1/system/status` | key | `api.SystemStatus`: fixed JSON, instant, never calls Hydra (for Narratarr) |
 | `/api/v1/indexer` | key | `api.Indexers` |
 | `/api/v1/search` | key | `api.Search` |
 | `/1/api` | key | `api.RSS` (other ids: 404) |
@@ -205,6 +206,22 @@ parameter, and only sends its key to such links. For RSS results RMAB has no
    `Retry-After` if Hydra sent one (RMAB retries those); everything else,
    timeouts and connection errors → `502` (or `504` for timeouts).
    Never echo upstream bodies or URLs.
+
+## Narratarr side
+
+[Narratarr](https://github.com/narratarr/narratarr) (`narratarr/sources/prowlarr.py`,
+checked Dec 2026) is a second Prowlarr client. It sends `X-Api-Key` on API calls.
+
+- **Test button:** `GET /api/v1/system/status` (reads `version`), then `GET /api/v1/indexer`
+  (counts entries with `enable`, matches its ebook categories against
+  `capabilities.categories[].id` and `subCategories[].id`). Any status ≥ 400 fails the test.
+  The shim answers `{"appName": "Prowlarr", "instanceName": "<SHIM_INDEXER_NAME>", "version": "1.0.0-shim"}`.
+- **Search and "latest":** `GET /api/v1/search?query=…&type=search&limit=100&categories=…`;
+  "latest" sends an empty `query`. Keeps results with `protocol` usenet and a `downloadUrl`.
+- **Grab:** strips `apikey` from `downloadUrl`, adds it back as a query parameter when the
+  link's scheme and host equal its configured Prowlarr URL, follows up to 5 redirects and
+  expects `<nzb` in the first 4 KiB. Download links therefore need the base Narratarr uses
+  (request `Host`, or a matching `SHIM_PUBLIC_URL`).
 
 ## NZBHydra2 side
 
