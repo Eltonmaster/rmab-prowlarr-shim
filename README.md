@@ -69,6 +69,13 @@ ones are missing.
    with every search and its "latest" list; `SHIM_RSS_CATEGORIES` does not apply to it.
 4. Usenet releases are sent to SABnzbd, so set up SABnzbd in Narratarr as well.
 
+## Umlauts in searches
+
+Release names spell German umlauts out ("Toedliche Spiele"), but most indexers search
+"Tödliche" as "Todliche" and miss them. So when a search contains ä, ö, ü or ß, the shim
+also searches the spelled-out version (ae, oe, ue, ss) and merges both result lists. This
+helps Narratarr and RMAB alike and costs one extra Hydra search, only for such queries.
+
 ## Configuration
 
 All settings are environment variables.

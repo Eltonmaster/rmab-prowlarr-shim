@@ -21,7 +21,8 @@ ReadMeABook ──(Prowlarr API, SHIM_API_KEY)──▶ shim ──(Newznab /api
 
 - Go standard library only. No third-party modules.
 - No background goroutines, tickers or polling. The process only works while
-  serving a request.
+  serving a request. (A request may start a goroutine it waits for before answering:
+  the second spelling of an umlaut search, see `/api/v1/search`.)
 - One shared `*http.Client` (built in `cmd/shim`) for all calls to Hydra.
 - NZBs are streamed (`io.Copy`), never buffered whole.
 - Never log a query string, an API key or a Hydra download URL. Log hosts and paths only.
@@ -126,6 +127,14 @@ RMAB sends `query`, `type=search`, `limit=100`, `extended=1`, repeated
 - If `indexerIds` is present and does not contain `1`: answer `[]` without calling Hydra.
 - Otherwise call `Hydra.Search` with `{Query: query, Categories: categories, Limit: limit}`
   under `SEARCH_TIMEOUT`.
+- **Umlauts:** when `query` contains ä, ö, ü, Ä, Ö, Ü, ß or ẞ, also search the same request
+  with them spelled out (`Tödliche` → `Toedliche`, `ß` → `ss`), at the same time and each under
+  `SEARCH_TIMEOUT`. Scene release names spell umlauts out, but indexers usually fold `ö` to `o`
+  in searches, so "Tödliche Spiele Suzanne Collins" finds nothing while the spelled-out query
+  finds the release. Merge: results of the query as sent first, then new ones from the other
+  (same release = same `GUID`, or the same link when there is no GUID). If one search fails it
+  is logged (no query) and ignored; if both fail, the first one's error is answered. Costs one
+  extra Hydra search, only for queries with umlauts. RSS (empty query) is unaffected.
 - Answer a JSON array (never `null`), one object per release:
 
 ```json
